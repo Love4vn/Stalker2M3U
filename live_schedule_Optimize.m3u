@@ -1,211 +1,266 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=902082&extension=ts&play_token=6Gi7oed3TL
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=902082&extension=ts&play_token=Gfnugkom4l
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174218&extension=ts&play_token=y6yXzOsJjj
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902082&extension=ts&play_token=KIFNwNdJkR
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=902081&extension=ts&play_token=NAS2S0vgdp
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=902081&extension=ts&play_token=146tuit9az
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",01/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174214&extension=ts&play_token=yAI0jCrMmJ
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902081&extension=ts&play_token=UpM86mwbDR
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",02/12 03:00 AM | Coventry City vs Ipswich Town (HK┃ NOW SPORTS EPL 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=382836&extension=ts&play_token=XEKagPBoEO
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",02/12 03:00 AM | Coventry City vs Ipswich Town (HK┃ NOW SPORTS EPL 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=382836&extension=ts&play_token=PMMOMIHU8W
+#EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",02/12 03:00 AM | Coventry City vs Ipswich Town (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1311894&extension=ts&play_token=CJkMIqBAMp
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=382836&extension=ts&play_token=jqYz1iSvE5
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394553&extension=ts&play_token=1fcz76Zv1m
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312176&extension=ts&play_token=NJmYBJ3kBy
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394553&extension=ts&play_token=f2lYM9SbAJ
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312176&extension=ts&play_token=wnbEy1BWH7
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174231&extension=ts&play_token=4s6uDLP04l
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=394553&extension=ts&play_token=OHicsrg36f
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174226&extension=ts&play_token=7qIxXP77Q6
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312176&extension=ts&play_token=320sMoqINE
+#EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=394553&extension=ts&play_token=roCusk7wul
+#EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312176&extension=ts&play_token=gLVpcxY4bS
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312008&extension=ts&play_token=B4lASMGMKh
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312033&extension=ts&play_token=dCGOgCHGVP
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312049&extension=ts&play_token=GSQbSTYGNE
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312008&extension=ts&play_token=rTGPBIKYKV
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312033&extension=ts&play_token=oq6PtEdx5N
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312049&extension=ts&play_token=LF0KXSlGDr
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1311899&extension=ts&play_token=TQC6eQPQrb
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312008&extension=ts&play_token=0sKvl99s7x
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174236&extension=ts&play_token=PLfAiopCGg
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174218&extension=ts&play_token=R8AyNXUHyX
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174214&extension=ts&play_token=ZD7NWCbmfx
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311894&extension=ts&play_token=jJhg6aYUCo
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174231&extension=ts&play_token=GV1U0aW6W9
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174226&extension=ts&play_token=SutnChze90
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311899&extension=ts&play_token=N9sayrNkig
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174236&extension=ts&play_token=Od7gwiau0p
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174218&extension=ts&play_token=TLtJA63uHH
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174214&extension=ts&play_token=x8G5nqjQeu
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311894&extension=ts&play_token=4wYmUayGny
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174231&extension=ts&play_token=ciDYqThILD
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174226&extension=ts&play_token=1K0laKm3Sj
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311899&extension=ts&play_token=x2rshAmdgZ
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 01:45 AM | Cagliari vs AC Milan (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174236&extension=ts&play_token=ONCZ9784N6
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312033&extension=ts&play_token=R6Met4rdF2
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174218&extension=ts&play_token=y6yXzOsJjj
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312049&extension=ts&play_token=2fX4z8adAj
+#EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312008&extension=ts&play_token=4UrFOo3cQs
+#EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312033&extension=ts&play_token=tbAYRArFk2
+#EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312049&extension=ts&play_token=0FpAHefAJh
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=w7tcimnBS7
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312048&extension=ts&play_token=4Oj4f6LA6j
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=394557&extension=ts&play_token=0iANDagEQp
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312177&extension=ts&play_token=Cn8AY8hC59
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312036&extension=ts&play_token=SKeTSuQPvq
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312048&extension=ts&play_token=OL0lz0PJvs
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=394557&extension=ts&play_token=LIQPOIpQfR
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312177&extension=ts&play_token=TSDAKZwysV
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174214&extension=ts&play_token=yAI0jCrMmJ
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312036&extension=ts&play_token=7OBPvpn4Dn
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1311894&extension=ts&play_token=CJkMIqBAMp
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312048&extension=ts&play_token=9Fszkt99VF
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174231&extension=ts&play_token=4s6uDLP04l
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=394557&extension=ts&play_token=KSUZ6uHH9U
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174226&extension=ts&play_token=7qIxXP77Q6
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312177&extension=ts&play_token=xZXth0kl0a
+#EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312036&extension=ts&play_token=qDf9DRnlQO
+#EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312048&extension=ts&play_token=CsNgAHdepE
+#EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=394557&extension=ts&play_token=UbHDF0aHHK
+#EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312177&extension=ts&play_token=Ips8X4TIgn
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312002&extension=ts&play_token=k6ki8akbII
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312002&extension=ts&play_token=zk2qlFGcyX
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1311899&extension=ts&play_token=TQC6eQPQrb
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312002&extension=ts&play_token=waVf2FrNcA
+#EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312002&extension=ts&play_token=eRAUo13A5B
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ HUB PREMIER 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer A988CC70E12A9D070DCAFB1945CA249D
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314077&extension=ts&play_token=Kt26Akq7Br
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ HUB PREMIER 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 117DD43F3CDAC612CFD16982D3FB8BE3
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314077&extension=ts&play_token=NG9UG2N2d3
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 621A1FFCB4AAFBDE0F003893871302FE
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1174236&extension=ts&play_token=PLfAiopCGg
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-header=Authorization: Bearer 59228CAE5C8F066F2CB2ED906F6CBA73
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1314077&extension=ts&play_token=OL4lRAHt89
+#EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",02/12 03:00 AM | Coventry City vs Ipswich Town (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174218&extension=ts&play_token=R8AyNXUHyX
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174214&extension=ts&play_token=ZD7NWCbmfx
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311894&extension=ts&play_token=jJhg6aYUCo
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174231&extension=ts&play_token=GV1U0aW6W9
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174226&extension=ts&play_token=SutnChze90
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311899&extension=ts&play_token=N9sayrNkig
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 5CFA1103FAB8A14FA30EB3BAB91E3B92
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174236&extension=ts&play_token=Od7gwiau0p
-#EXTINF:-1 tvg-id="1174218" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174218&extension=ts&play_token=TLtJA63uHH
-#EXTINF:-1 tvg-id="1174214" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174214&extension=ts&play_token=x8G5nqjQeu
-#EXTINF:-1 tvg-id="1311894" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311894&extension=ts&play_token=4wYmUayGny
-#EXTINF:-1 tvg-id="1174231" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174231&extension=ts&play_token=ciDYqThILD
-#EXTINF:-1 tvg-id="1174226" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174226&extension=ts&play_token=1K0laKm3Sj
-#EXTINF:-1 tvg-id="1311899" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1311899&extension=ts&play_token=x2rshAmdgZ
-#EXTINF:-1 tvg-id="1174236" group-title="⚽️🇮🇹|Live Serie A" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",01/12 02:45 AM | Cagliari - AC Milan (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 11DB59E1C7FDDC8464682BF3A1DF711F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1174236&extension=ts&play_token=ONCZ9784N6
+#EXTVLCOPT:http-header=Authorization: Bearer AC116F6EDE82C9A7A5322848C04A6FCB
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1314077&extension=ts&play_token=1StFNE45E6
