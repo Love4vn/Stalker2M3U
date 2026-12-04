@@ -1,51 +1,21 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="794966" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png",03/12 05:00 PM | ┃ MANCHESTER UNITED F.C (MATCH TIME)
+#EXTINF:-1 tvg-id="1313084" group-title="Live FA, League Cup-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 02:30 AM | Live Football 01 Wimborne v Bradford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794966&extension=ts&play_token=ivFvOnpIPG
-#EXTINF:-1 tvg-id="794960" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_335aa150b37594f0.png",03/12 05:00 PM | ┃ NEWCASTLE UNITED F.C (MATCH TIME)
+#EXTVLCOPT:http-header=Authorization: Bearer 642EA944A948AE3C0E50E6158C451FE8
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313084&extension=ts&play_token=16gEVUgjCp
+#EXTINF:-1 tvg-id="1313084" group-title="Live FA, League Cup-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 02:30 AM | Live Football 01 Wimborne v Bradford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794960&extension=ts&play_token=iw4rfTFQbK
-#EXTINF:-1 tvg-id="794948" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2f321a00b0394f60.png",03/12 05:00 PM | ┃ WEST HAM UNITED F.C (MATCH TIME)
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 391AABCD778697CD9F9A8D1B0C3948DF
+http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1313084&extension=ts&play_token=UeU3OeH3UG
+#EXTINF:-1 tvg-id="1313084" group-title="Live FA, League Cup-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 02:30 AM | Live Football 01 Wimborne v Bradford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=794948&extension=ts&play_token=TfIFQZcSTF
-#EXTINF:-1 tvg-id="1802341" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",03/12 05:00 PM | PSF03 Newcastle United vs Strasbourg
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 616F868661BBC10EC77A45C41AE15F72
+http://localhost/ch/1313084_
+#EXTINF:-1 tvg-id="1313084" group-title="Live FA, League Cup-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",05/12 02:30 AM | Live Football 01 Wimborne v Bradford
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802341&extension=ts&play_token=xDltkLWN4d
-#EXTINF:-1 tvg-id="1802350" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",03/12 05:00 PM | PSF12 Newcastle United vs Bayer Leverkusen
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802350&extension=ts&play_token=Gccbv8Welu
-#EXTINF:-1 tvg-id="1802353" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",03/12 05:00 PM | PSF15 Manchester United vs Milan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802353&extension=ts&play_token=jnXlxI01SC
-#EXTINF:-1 tvg-id="1313094" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",03/12 05:00 PM | Live Football 09 Manchester United vs Crystal Palace
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313094&extension=ts&play_token=JbqJKq7zux
-#EXTINF:-1 tvg-id="933199" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f7e3665e76f3f41c.png",03/12 05:00 PM | USA┃ PARAMOUNT+ SPORT 37 UEFA EUROPA LEAGUE MAN UNITED VS PAOK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=933199&extension=ts&play_token=YlPHNIILdg
-#EXTINF:-1 tvg-id="858622" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_496902e736829270.png",03/12 05:00 PM | USA┃ BALLY SPORTS KANSAS CITY HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=858622&extension=ts&play_token=3VC2d3dcsY
-#EXTINF:-1 tvg-id="1367481" group-title="Live UEFA Champions League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4b72bd22cc64a209.png",03/12 05:00 PM | USA┃ SPORTING KANSAS CITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 2CA18AC1B21DAE9FE4DC14A4B0069160
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1367481&extension=ts&play_token=lsVtpFET4v
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2DC83970B309021C9FFCAF6C40E5DF99
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1313084&extension=ts&play_token=QUb7zeMp3v
