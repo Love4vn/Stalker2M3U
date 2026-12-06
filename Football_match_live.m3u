@@ -1,246 +1,271 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2048894" group-title="⚽️🇮🇹|Live Serie A-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",06/12 08:00 PM | Lazio vs. Atalanta Lega Serie A | 8K GB: DAZN 35
+#EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2048894&extension=ts&play_token=m9NVZJlqUW
-#EXTINF:-1 tvg-id="2145318" group-title="⚽️🇩🇪|Live Bundesliga-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",06/12 08:30 PM | Schalke 04 Borussia Dortmund Bundesliga | 8K ES: DAZN 43
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312810&extension=ts&play_token=02BN2HJoJC
+#EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145318&extension=ts&play_token=LPkr2kHgET
-#EXTINF:-1 tvg-id="2066934" group-title="⚽️🇩🇪|Live Bundesliga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",06/12 08:30 PM | Schalke 04 vs. Dortmund all | 8K BR: SOCCER 23
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312811&extension=ts&play_token=ROt5M83oDT
+#EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066934&extension=ts&play_token=YFShcrOZnV
-#EXTINF:-1 tvg-id="2048894" group-title="⚽️🇮🇹|Live Serie A-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",06/12 09:00 PM | Lazio vs. Atalanta Lega Serie A | 8K GB: DAZN 35
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312822&extension=ts&play_token=qa4MZLThNV
+#EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2048894&extension=ts&play_token=m9NVZJlqUW
-#EXTINF:-1 tvg-id="2066932" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",06/12 09:15 PM | Athletic Club vs. Real Madrid all | 8K BR: SOCCER 25
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312833&extension=ts&play_token=TTM2y52X1M
+#EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 02:00 AM | ┃ LA LIGA REAL MADRID FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066932&extension=ts&play_token=RVSRL0pmiq
-#EXTINF:-1 tvg-id="2145318" group-title="⚽️🇩🇪|Live Bundesliga-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",06/12 09:30 PM | Schalke 04 Borussia Dortmund Bundesliga | 8K ES: DAZN 43
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145318&extension=ts&play_token=LPkr2kHgET
-#EXTINF:-1 tvg-id="2066934" group-title="⚽️🇩🇪|Live Bundesliga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",06/12 09:30 PM | Schalke 04 vs. Dortmund all | 8K BR: SOCCER 23
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066934&extension=ts&play_token=YFShcrOZnV
-#EXTINF:-1 tvg-id="2066932" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",06/12 10:15 PM | Athletic Club vs. Real Madrid all | 8K BR: SOCCER 25
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066932&extension=ts&play_token=RVSRL0pmiq
-#EXTINF:-1 tvg-id="2066932" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",06/12 10:15 PM | Athletic Club vs. Real Madrid all | 8K BR: SOCCER 25
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066932&extension=ts&play_token=RVSRL0pmiq
-#EXTINF:-1 tvg-id="2048873" group-title="⚽️🇮🇹|Live Serie A-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",06/12 11:00 PM | Juventus vs. Udinese Lega Serie A | 8K GB: DAZN 56
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2048873&extension=ts&play_token=S3CTe2MUUy
-#EXTINF:-1 tvg-id="2048873" group-title="⚽️🇮🇹|Live Serie A-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",07/12 12:00 AM | Juventus vs. Udinese Lega Serie A | 8K GB: DAZN 56
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2048873&extension=ts&play_token=S3CTe2MUUy
-#EXTINF:-1 tvg-id="2048866" group-title="⚽️🇮🇹|Live Serie A-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",07/12 01:45 AM | Milan vs. Parma Lega Serie A | 8K GB: DAZN 63
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2048866&extension=ts&play_token=ohsq6b8Jj4
-#EXTINF:-1 tvg-id="2066924" group-title="⚽️🇨🇵|Live Ligue 1-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",07/12 01:45 AM | Marseille vs. Nice all | 8K BR: SOCCER 33
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066924&extension=ts&play_token=TyarCWfmfL
-#EXTINF:-1 tvg-id="1910155" group-title="⚽️🇨🇵|Live Ligue 1-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/fanatiz-premium.png",07/12 01:45 AM | (Fanatiz 035) Olympique Marseille vs Nice ( :00)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1910155&extension=ts&play_token=OsobhDQtOQ
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314038&extension=ts&play_token=g3S8pjKOOq
 #EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312810&extension=ts&play_token=NWEEkR5E3R
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312810_
 #EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312811&extension=ts&play_token=7tSd5UsBtM
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312811_
 #EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312822&extension=ts&play_token=IzTuDBrMSV
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312822_
 #EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1312833&extension=ts&play_token=xMW4SbLkJB
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312833_
 #EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 02:00 AM | ┃ LA LIGA REAL MADRID FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1314038&extension=ts&play_token=Iax4z8q11R
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1314038_
 #EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312810&extension=ts&play_token=ruGFBputCF
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312810&extension=ts&play_token=HuHHoWxBbi
 #EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HEVC HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312811&extension=ts&play_token=YAcrn9MVuE
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312811&extension=ts&play_token=tX4NOStQKt
 #EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312822&extension=ts&play_token=m7uzbiNN5H
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312822&extension=ts&play_token=jB7sIpFGQV
 #EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 02:00 AM | ┃ REAL MADRID TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312833&extension=ts&play_token=acBbnoyGYN
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312833&extension=ts&play_token=h48i7QZ7AL
 #EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 02:00 AM | ┃ LA LIGA REAL MADRID FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1314038&extension=ts&play_token=j08SWuQWA4
-#EXTINF:-1 tvg-id="1949491" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",07/12 02:00 AM | US (ESPN+ 421) Soccer: Ath. Club vs. Real Madrid (Ath. Club vs. Real Madrid) ( :00)
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1314038&extension=ts&play_token=SLev0AO5LV
+#EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 02:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949491&extension=ts&play_token=phfJl3E6Nm
-#EXTINF:-1 tvg-id="1949490" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",07/12 02:00 AM | US (ESPN+ 422) Soccer: Ath. Club vs. Real Madrid (Ath. Club vs. Real Madrid (ESP)) ( :05)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949490&extension=ts&play_token=0adTFEhTNY
-#EXTINF:-1 tvg-id="1949489" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",07/12 02:00 AM | US (ESPN+ 423) Soccer: Ath. Club vs. Real Madrid (Ath. Club vs. Real Madrid (ESP)) ( :10)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949489&extension=ts&play_token=FW2JrUG9qA
-#EXTINF:-1 tvg-id="1395515" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/REALMADRID.png",07/12 02:00 AM | LA LIGA| REAL MADRID
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1395515&extension=ts&play_token=3r0I9r81SJ
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1367493&extension=ts&play_token=kB8W3d3ir1
 #EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 02:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1367493&extension=ts&play_token=yGVCMuyT0w
-#EXTINF:-1 tvg-id="2046573" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",07/12 02:00 AM | Real Madrid x Andorra Liga ACB | 8K PT: DAZN 32
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046573&extension=ts&play_token=SNh1UbbwDh
-#EXTINF:-1 tvg-id="2046510" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",07/12 02:00 AM | Atl. Madrid x Betis | 8K PT: DAZN 95
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046510&extension=ts&play_token=4AIhlJJHyP
-#EXTINF:-1 tvg-id="2066932" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",07/12 02:00 AM | Athletic Club vs. Real Madrid all | 8K BR: SOCCER 25
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066932&extension=ts&play_token=RVSRL0pmiq
-#EXTINF:-1 tvg-id="2066923" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",07/12 02:00 AM | Atlético Madrid vs. Betis all | 8K BR: SOCCER 34
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066923&extension=ts&play_token=JPbImX7g3l
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1367493_
 #EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 02:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1367493&extension=ts&play_token=HFpcBXYsyR
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1367493&extension=ts&play_token=oh6Aeu41Pf
+#EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=587511&extension=ts&play_token=Qqhlft4kWT
+#EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=897453&extension=ts&play_token=ap3vCjrnoO
+#EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=897454&extension=ts&play_token=Q2miZEhchv
 #EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=587511&extension=ts&play_token=8p9TF6VIAV
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/587511_
 #EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=897453&extension=ts&play_token=RTgcbNPHWW
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/897453_
 #EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer FE4064DB934D0C68098B4F71216C0D16
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=897454&extension=ts&play_token=8XRAF6eSi9
-#EXTINF:-1 tvg-id="1360892" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.118/picons/logos/logos/REAL-MADRID%c2%a0.png",07/12 02:00 AM | SPT| REAL MADRID TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1360892&extension=ts&play_token=8IRaxYVf3H
-#EXTINF:-1 tvg-id="1972996" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/SPAIN/1972996.png",07/12 02:00 AM | ES| REAL MADRID FHD ᴿᴬᵂ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1972996&extension=ts&play_token=wMR0ThnBdV
-#EXTINF:-1 tvg-id="1796581" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.92/images/1796581.png",07/12 02:00 AM | ES| REAL MADRID TV FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1796581&extension=ts&play_token=H3grTAVuUw
-#EXTINF:-1 tvg-id="2068291" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/SPAINNEW/REALMADRID.png",07/12 02:00 AM | ES-C| REAL MADRID TV ᴿᴬᵂ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2068291&extension=ts&play_token=fSsn2D9HUq
-#EXTINF:-1 tvg-id="1870429" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/LATINO/REAL-MADRID.png",07/12 02:00 AM | MXC| REAL MADRID TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1870429&extension=ts&play_token=SpZvAe9qwG
-#EXTINF:-1 tvg-id="1870428" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/LATINO/REAL-MADRID.png",07/12 02:00 AM | MXC| REAL MADRID TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1870428&extension=ts&play_token=DWMmrRYFSb
-#EXTINF:-1 tvg-id="1965395" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/LATINO/1965395.png",07/12 02:00 AM | VIX| REAL MADRID TV ᴿᴬᵂ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1965395&extension=ts&play_token=B1g0e9bc6M
-#EXTINF:-1 tvg-id="1461444" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://picons.cmshulk.com/picons/1461444.png",07/12 02:00 AM | VIX| REAL MADRID TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1461444&extension=ts&play_token=096IOam2xV
-#EXTINF:-1 tvg-id="1919518" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/logos/1919518.png",07/12 02:00 AM | VD| REAL MADRID TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8C2BDBD5D8D11B3B66D4BD444D30F5B2
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919518&extension=ts&play_token=jmCUwFdw9O
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/897454_
 #EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=587511&extension=ts&play_token=amnZFPtww6
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=587511&extension=ts&play_token=E74BWT6kkD
 #EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897453&extension=ts&play_token=5LAigGxaQ3
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897453&extension=ts&play_token=DKnQaqaPmB
 #EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 02:00 AM | ES┃ REAL MADRID TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer BC9E42B740C6AAE90DA431143F35164F
-http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897454&extension=ts&play_token=YmplqUm88F
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897454&extension=ts&play_token=XNMwb0zcIu
+#EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312810&extension=ts&play_token=02BN2HJoJC
+#EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312811&extension=ts&play_token=ROt5M83oDT
+#EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312822&extension=ts&play_token=qa4MZLThNV
+#EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312833&extension=ts&play_token=TTM2y52X1M
+#EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 03:00 AM | ┃ LA LIGA REAL MADRID FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1314038&extension=ts&play_token=g3S8pjKOOq
+#EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312810_
+#EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312811_
+#EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312822_
+#EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1312833_
+#EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 03:00 AM | ┃ LA LIGA REAL MADRID FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1314038_
+#EXTINF:-1 tvg-id="1312810" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312810&extension=ts&play_token=HuHHoWxBbi
+#EXTINF:-1 tvg-id="1312811" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HEVC HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312811&extension=ts&play_token=tX4NOStQKt
+#EXTINF:-1 tvg-id="1312822" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312822&extension=ts&play_token=jB7sIpFGQV
+#EXTINF:-1 tvg-id="1312833" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_eac6db9aaf66fa06.png",07/12 03:00 AM | ┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1312833&extension=ts&play_token=h48i7QZ7AL
+#EXTINF:-1 tvg-id="1314038" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fc2e0d67eea465ac.png",07/12 03:00 AM | ┃ LA LIGA REAL MADRID FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1314038&extension=ts&play_token=SLev0AO5LV
+#EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 03:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1367493&extension=ts&play_token=kB8W3d3ir1
+#EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 03:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/1367493_
+#EXTINF:-1 tvg-id="1367493" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_67a395389eb0b5d6.png",07/12 03:00 AM | USA Soccer08: Europe : Olympiakos Piraeus vs Real Madrid @
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=1367493&extension=ts&play_token=oh6Aeu41Pf
+#EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=587511&extension=ts&play_token=Qqhlft4kWT
+#EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=897453&extension=ts&play_token=ap3vCjrnoO
+#EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 2322A1287F8B1908A75C7780AAA24A5B
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=897454&extension=ts&play_token=Q2miZEhchv
+#EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/587511_
+#EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/897453_
+#EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer BC75A7DCC0BE2F35B91B19EA7E9ABC74
+http://localhost/ch/897454_
+#EXTINF:-1 tvg-id="587511" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=587511&extension=ts&play_token=E74BWT6kkD
+#EXTINF:-1 tvg-id="897453" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897453&extension=ts&play_token=DKnQaqaPmB
+#EXTINF:-1 tvg-id="897454" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_beb9475cf5fe8190.png",07/12 03:00 AM | ES┃ REAL MADRID TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:51:32:B0; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 92960E24A2D1C756D9060DA7400B3D70
+http://line.watchtivo-8k.com:80/play/live.php?mac=00:1A:79:51:32:B0&stream=897454&extension=ts&play_token=XNMwb0zcIu
