@@ -1,141 +1,786 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1174218" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW 50FPS)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174218&extension=ts&play_token=9acXl0TCU4
-#EXTINF:-1 tvg-id="1174214" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174214&extension=ts&play_token=QFgXWjqVCc
-#EXTINF:-1 tvg-id="1311894" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC RAW)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311894&extension=ts&play_token=fpWw0gSIsS
-#EXTINF:-1 tvg-id="1174231" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174231&extension=ts&play_token=Forj0aN0j3
-#EXTINF:-1 tvg-id="1174226" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174226&extension=ts&play_token=Y5CUC8q74j
-#EXTINF:-1 tvg-id="1311899" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1311899&extension=ts&play_token=KCrRL37N2u
-#EXTINF:-1 tvg-id="1174236" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 8F1240E9FD613A3095872D848EAAD96C
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1174236&extension=ts&play_token=0lemXreox5
-#EXTINF:-1 tvg-id="1174218" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTINF:-1 tvg-id="1311994" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a752169de2fa401f.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174218&extension=ts&play_token=bJTrm8FERF
-#EXTINF:-1 tvg-id="1174214" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311994_
+#EXTINF:-1 tvg-id="1312028" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174214&extension=ts&play_token=vwAU7upJFZ
-#EXTINF:-1 tvg-id="1311894" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312028_
+#EXTINF:-1 tvg-id="1312050" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311894&extension=ts&play_token=hTGWa57VWF
-#EXTINF:-1 tvg-id="1174231" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312050_
+#EXTINF:-1 tvg-id="870313" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174231&extension=ts&play_token=P4ek09p2x2
-#EXTINF:-1 tvg-id="1174226" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/870313_
+#EXTINF:-1 tvg-id="1312185" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174226&extension=ts&play_token=KkoDEWcTqX
-#EXTINF:-1 tvg-id="1311899" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312185_
+#EXTINF:-1 tvg-id="1311994" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a752169de2fa401f.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311994&extension=ts&play_token=Ofy9vLXAlu
+#EXTINF:-1 tvg-id="1312028" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312028&extension=ts&play_token=X92bu2z9Qk
+#EXTINF:-1 tvg-id="1312050" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312050&extension=ts&play_token=kmVTSbHJWB
+#EXTINF:-1 tvg-id="870313" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=870313&extension=ts&play_token=IaEk0xLJTe
+#EXTINF:-1 tvg-id="1312185" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cd4a9a49cd01676d.png",08/12 08:00 PM |  (UK┃ SKY SPORTS+ HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312185&extension=ts&play_token=UvcMGGgk9l
+#EXTINF:-1 tvg-id="1312004" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b44e8205df97651.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1311899&extension=ts&play_token=E6lpd7IXSz
-#EXTINF:-1 tvg-id="1174236" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312004_
+#EXTINF:-1 tvg-id="1312026" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer D1549EAB1CC666B0A5716863FA390934
-http://line.ciao-ott.net:80/play/live.php?mac=00:1A:79:C8:7B:30&stream=1174236&extension=ts&play_token=w1VySpV0fY
-#EXTINF:-1 tvg-id="1174218" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312026_
+#EXTINF:-1 tvg-id="1312043" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312043_
+#EXTINF:-1 tvg-id="394549" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/394549_
+#EXTINF:-1 tvg-id="1312186" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1312186_
+#EXTINF:-1 tvg-id="1312004" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8b44e8205df97651.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312004&extension=ts&play_token=CKj1dqoFtn
+#EXTINF:-1 tvg-id="1312026" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312026&extension=ts&play_token=MZX44wEOHV
+#EXTINF:-1 tvg-id="1312043" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312043&extension=ts&play_token=9ExDzULq5z
+#EXTINF:-1 tvg-id="394549" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=394549&extension=ts&play_token=eZC5mDxkBy
+#EXTINF:-1 tvg-id="1312186" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6831baf64dadaf59.png",08/12 08:00 PM |  (UK┃ SKY SPORTS TENNIS HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312186&extension=ts&play_token=a0i11epi0D
+#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",08/12 08:00 PM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858523_
+#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",08/12 08:00 PM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/988078_
+#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",08/12 08:00 PM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858523&extension=ts&play_token=BvSiCQuDwF
+#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",08/12 08:00 PM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=988078&extension=ts&play_token=tukWT4rNIU
+#EXTINF:-1 tvg-id="858673" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68e964db11f148b2.png",08/12 08:00 PM |  (USA┃ SNY SPORTS HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858673_
+#EXTINF:-1 tvg-id="858673" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_68e964db11f148b2.png",08/12 08:00 PM |  (USA┃ SNY SPORTS HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858673&extension=ts&play_token=YTeJ2Rb1NO
+#EXTINF:-1 tvg-id="1972847" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",08/12 08:00 PM |  (PPV┃ TENNIS CHANNEL FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1972847_
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174221_
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174217_
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311897_
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174234_
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174229_
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311902_
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174239_
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174221&extension=ts&play_token=BiutT0dSMi
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174217&extension=ts&play_token=aMI4eVEG88
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311897&extension=ts&play_token=ly9bc6OtcC
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174234&extension=ts&play_token=J3vW6sDgIX
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174229&extension=ts&play_token=Hs0QmSlxH2
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311902&extension=ts&play_token=hG9IpYDqAQ
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Villarreal - Sabah (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174239&extension=ts&play_token=9GbvSGIQIX
+#EXTINF:-1 tvg-id="858592" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8702eb64f3b64d31.png",09/12 12:45 AM | Villarreal - Sabah (USA┃ BEIN SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858592_
+#EXTINF:-1 tvg-id="858592" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8702eb64f3b64d31.png",09/12 12:45 AM | Villarreal - Sabah (USA┃ BEIN SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858592&extension=ts&play_token=Ebe8bZLQNr
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174221_
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174217_
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311897_
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174234_
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174229_
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311902_
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174239_
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174221&extension=ts&play_token=BiutT0dSMi
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174217&extension=ts&play_token=aMI4eVEG88
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311897&extension=ts&play_token=ly9bc6OtcC
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174234&extension=ts&play_token=J3vW6sDgIX
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174229&extension=ts&play_token=Hs0QmSlxH2
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311902&extension=ts&play_token=hG9IpYDqAQ
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 12:45 AM | Viking - Feyenoord (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174239&extension=ts&play_token=9GbvSGIQIX
+#EXTINF:-1 tvg-id="858591" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0353fef0235627fd.png",09/12 12:45 AM | Viking - Feyenoord (USA┃ BEIN SPORTS 5 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858591_
+#EXTINF:-1 tvg-id="858591" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0353fef0235627fd.png",09/12 12:45 AM | Viking - Feyenoord (USA┃ BEIN SPORTS 5 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858591&extension=ts&play_token=RISKMkErP1
+#EXTINF:-1 tvg-id="1174219" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174219_
+#EXTINF:-1 tvg-id="1174215" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174215_
+#EXTINF:-1 tvg-id="1311895" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311895_
+#EXTINF:-1 tvg-id="1174232" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174232_
+#EXTINF:-1 tvg-id="1174227" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174227_
+#EXTINF:-1 tvg-id="1311900" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311900_
+#EXTINF:-1 tvg-id="1174237" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174237_
+#EXTINF:-1 tvg-id="1174219" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174219&extension=ts&play_token=Irqlq83vE3
+#EXTINF:-1 tvg-id="1174215" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174215&extension=ts&play_token=3ZLzUZtaHb
+#EXTINF:-1 tvg-id="1311895" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311895&extension=ts&play_token=V98IKxOglS
+#EXTINF:-1 tvg-id="1174232" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174232&extension=ts&play_token=EOY1cBLWnw
+#EXTINF:-1 tvg-id="1174227" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174227&extension=ts&play_token=tRoomqooW0
+#EXTINF:-1 tvg-id="1311900" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311900&extension=ts&play_token=GpgMzP0qf0
+#EXTINF:-1 tvg-id="1174237" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Manchester United - RB Leipzig (UK┃ TNT SPORTS 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174237&extension=ts&play_token=mYsVuwOiu4
+#EXTINF:-1 tvg-id="858592" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8702eb64f3b64d31.png",09/12 03:00 AM | Manchester United - RB Leipzig (USA┃ BEIN SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858592_
+#EXTINF:-1 tvg-id="858592" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8702eb64f3b64d31.png",09/12 03:00 AM | Manchester United - RB Leipzig (USA┃ BEIN SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858592&extension=ts&play_token=Ebe8bZLQNr
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174221_
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174217_
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311897_
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174234_
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174229_
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311902_
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174239_
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174221&extension=ts&play_token=BiutT0dSMi
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174217&extension=ts&play_token=aMI4eVEG88
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311897&extension=ts&play_token=ly9bc6OtcC
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174234&extension=ts&play_token=J3vW6sDgIX
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174229&extension=ts&play_token=Hs0QmSlxH2
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311902&extension=ts&play_token=hG9IpYDqAQ
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern München - Slavia Praha (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174239&extension=ts&play_token=9GbvSGIQIX
+#EXTINF:-1 tvg-id="858591" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0353fef0235627fd.png",09/12 03:00 AM | Bayern München - Slavia Praha (USA┃ BEIN SPORTS 5 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858591_
+#EXTINF:-1 tvg-id="858591" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0353fef0235627fd.png",09/12 03:00 AM | Bayern München - Slavia Praha (USA┃ BEIN SPORTS 5 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858591&extension=ts&play_token=RISKMkErP1
+#EXTINF:-1 tvg-id="858539" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8c46046800f37a7e.png",09/12 03:00 AM | Roma - Sporting CP (USA┃ CBS SPORTS NETWORK HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858539_
+#EXTINF:-1 tvg-id="858539" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8c46046800f37a7e.png",09/12 03:00 AM | Roma - Sporting CP (USA┃ CBS SPORTS NETWORK HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858539&extension=ts&play_token=ChRGF5BXMJ
+#EXTINF:-1 tvg-id="858590" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad48ae392ae8f46a.png",09/12 03:00 AM | Roma - Sporting CP (USA┃ BEIN SPORTS 6 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858590_
+#EXTINF:-1 tvg-id="858590" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad48ae392ae8f46a.png",09/12 03:00 AM | Roma - Sporting CP (USA┃ BEIN SPORTS 6 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858590&extension=ts&play_token=xSNb7ToSIU
+#EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1174218_
-#EXTINF:-1 tvg-id="1174214" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW)
+#EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1174214_
-#EXTINF:-1 tvg-id="1311894" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1311894_
-#EXTINF:-1 tvg-id="1174231" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1174231_
-#EXTINF:-1 tvg-id="1174226" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1174226_
-#EXTINF:-1 tvg-id="1311899" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 FHD)
+#EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1311899_
-#EXTINF:-1 tvg-id="1174236" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HD)
+#EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 455CC68254076BF49AB12BC0F1A60BB1
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
 http://localhost/ch/1174236_
-#EXTINF:-1 tvg-id="1174218" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174218&extension=ts&play_token=HUwU9VxjcB
-#EXTINF:-1 tvg-id="1174214" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174218&extension=ts&play_token=EARriTRlDu
+#EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174214&extension=ts&play_token=KqkXEe9UvN
-#EXTINF:-1 tvg-id="1311894" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174214&extension=ts&play_token=NVnHPbSTRc
+#EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311894&extension=ts&play_token=yvV38KYMOn
-#EXTINF:-1 tvg-id="1174231" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311894&extension=ts&play_token=JGuUSqcdy9
+#EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174231&extension=ts&play_token=JYWmQsupYz
-#EXTINF:-1 tvg-id="1174226" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174231&extension=ts&play_token=UPztGTbWnZ
+#EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174226&extension=ts&play_token=6sQho5Yvdy
-#EXTINF:-1 tvg-id="1311899" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174226&extension=ts&play_token=QoED2MQLLh
+#EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311899&extension=ts&play_token=bgW2Jh9gsQ
-#EXTINF:-1 tvg-id="1174236" group-title="Live FA, League Cup" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",08/12 02:30 AM | Guiseley 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 🏴󠁧󠁢󠁥󠁮󠁧󠁿 (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311899&extension=ts&play_token=OCoeaZu2lj
+#EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa - PSG (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EF549EBADAB72BCC27F8B73800CC285
-http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174236&extension=ts&play_token=LZ5D5Lqklk
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174236&extension=ts&play_token=esCEfXeTBX
+#EXTINF:-1 tvg-id="858588" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f092af8fca00a03e.png",09/12 03:00 AM | Napoli - Club Brugge (USA┃ BEIN SPORTS 8 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858588_
+#EXTINF:-1 tvg-id="858588" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f092af8fca00a03e.png",09/12 03:00 AM | Napoli - Club Brugge (USA┃ BEIN SPORTS 8 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858588&extension=ts&play_token=3mV6biVsJx
+#EXTINF:-1 tvg-id="858589" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8c2fd17a3070be3.png",09/12 03:00 AM | AEK Athens - Galatasaray (USA┃ BEIN SPORTS 7 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/858589_
+#EXTINF:-1 tvg-id="858589" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f8c2fd17a3070be3.png",09/12 03:00 AM | AEK Athens - Galatasaray (USA┃ BEIN SPORTS 7 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858589&extension=ts&play_token=kkSLmHOCez
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174221_
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174217_
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311897_
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174234_
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174229_
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311902_
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174239_
+#EXTINF:-1 tvg-id="1174221" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174221&extension=ts&play_token=BiutT0dSMi
+#EXTINF:-1 tvg-id="1174217" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174217&extension=ts&play_token=aMI4eVEG88
+#EXTINF:-1 tvg-id="1311897" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311897&extension=ts&play_token=ly9bc6OtcC
+#EXTINF:-1 tvg-id="1174234" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174234&extension=ts&play_token=J3vW6sDgIX
+#EXTINF:-1 tvg-id="1174229" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174229&extension=ts&play_token=Hs0QmSlxH2
+#EXTINF:-1 tvg-id="1311902" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311902&extension=ts&play_token=hG9IpYDqAQ
+#EXTINF:-1 tvg-id="1174239" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Bayern Munich vs Slavia Prague (UK┃ TNT SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174239&extension=ts&play_token=9GbvSGIQIX
+#EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174218_
+#EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174214_
+#EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311894_
+#EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174231_
+#EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174226_
+#EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311899_
+#EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174236_
+#EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174218&extension=ts&play_token=EARriTRlDu
+#EXTINF:-1 tvg-id="1174214" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174214&extension=ts&play_token=NVnHPbSTRc
+#EXTINF:-1 tvg-id="1311894" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311894&extension=ts&play_token=JGuUSqcdy9
+#EXTINF:-1 tvg-id="1174231" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174231&extension=ts&play_token=UPztGTbWnZ
+#EXTINF:-1 tvg-id="1174226" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174226&extension=ts&play_token=QoED2MQLLh
+#EXTINF:-1 tvg-id="1311899" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311899&extension=ts&play_token=OCoeaZu2lj
+#EXTINF:-1 tvg-id="1174236" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174236&extension=ts&play_token=esCEfXeTBX
+#EXTINF:-1 tvg-id="1174213" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS ULTIMATE 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174213_
+#EXTINF:-1 tvg-id="1174213" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM | Aston Villa vs Paris St Germain (UK┃ TNT SPORTS ULTIMATE 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174213&extension=ts&play_token=5I7vxD2w03
+#EXTINF:-1 tvg-id="1174220" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174220_
+#EXTINF:-1 tvg-id="1174216" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174216_
+#EXTINF:-1 tvg-id="1311896" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311896_
+#EXTINF:-1 tvg-id="1174233" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174233_
+#EXTINF:-1 tvg-id="1174228" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174228_
+#EXTINF:-1 tvg-id="1311901" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1311901_
+#EXTINF:-1 tvg-id="1174238" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 25E4C578DA2E517056CF1C3C41588C25
+http://localhost/ch/1174238_
+#EXTINF:-1 tvg-id="1174220" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 RAW 50FPS)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174220&extension=ts&play_token=8n0ZBSutni
+#EXTINF:-1 tvg-id="1174216" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174216&extension=ts&play_token=2pTg4r9lZZ
+#EXTINF:-1 tvg-id="1311896" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC RAW)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311896&extension=ts&play_token=NiQ7je2tpl
+#EXTINF:-1 tvg-id="1174233" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174233&extension=ts&play_token=6WjSeCng5N
+#EXTINF:-1 tvg-id="1174228" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174228&extension=ts&play_token=a8j0rnd3PC
+#EXTINF:-1 tvg-id="1311901" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1311901&extension=ts&play_token=rLKqtQv3dh
+#EXTINF:-1 tvg-id="1174238" group-title="Live UEFA Champions League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",09/12 03:00 AM |  (UK┃ TNT SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 83645A7E3EC3D67D2FBD0CA5E5F1D794
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1174238&extension=ts&play_token=1zm5H7QlKn
