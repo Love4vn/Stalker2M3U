@@ -48,6 +48,18 @@ jobs:
       - name: "① Chạy stalker_to_m3u.py"
         run: python stalker_to_m3u.py
 
+      # Giữ bản playlist tốt gần nhất: nếu portal chỉ trả về link giả
+      # (http://localhost/...) thì không ghi đè lên bản đang chạy được.
+      - name: "① Guard: keep last good Mac_playlist.m3u"
+        run: |
+          real=$(grep -E '^https?://' Mac_playlist.m3u | grep -vcE '^https?://(localhost|127\.0\.0\.1)(:|/|$)' || true)
+          total=$(grep -cE '^https?://' Mac_playlist.m3u || true)
+          echo "Real stream links: $real / $total"
+          if [ "${real:-0}" -eq 0 ]; then
+            echo "::warning::Portal returned no real stream links (only localhost placeholders). Keeping the previous Mac_playlist.m3u."
+            git checkout -- Mac_playlist.m3u
+          fi
+
       - name: "① Commit Mac_playlist.m3u"
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
