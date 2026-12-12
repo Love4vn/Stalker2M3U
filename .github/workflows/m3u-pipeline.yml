@@ -46,19 +46,52 @@ jobs:
       # ① STALKER → Mac_playlist.m3u
       # ============================================================
       - name: "① Chạy stalker_to_m3u.py"
-        run: python stalker_to_m3u.py
+        env:
+          # Tùy chọn: tạo secret MAC_LIST (mỗi dòng: url,mac) để không cần để MAC trong repo công khai.
+          # Không có secret thì dùng Mac_list.txt như trước.
+          MAC_LIST: ${{ secrets.MAC_LIST }}
+        run: |
+          set -o pipefail
+          MAC_FILE=Mac_list.txt
+          if [ -n "$MAC_LIST" ]; then
+            MAC_FILE="$RUNNER_TEMP/Mac_list.txt"
+            printf '%s\n' "$MAC_LIST" > "$MAC_FILE"
+            echo "Using MAC list from the MAC_LIST secret"
+          fi
+          python stalker_to_m3u.py "$MAC_FILE" 2>&1 | tee /tmp/stalker.log
 
       # Giữ bản playlist tốt gần nhất: nếu portal chỉ trả về link giả
       # (http://localhost/...) thì không ghi đè lên bản đang chạy được.
       - name: "① Guard: keep last good Mac_playlist.m3u"
         run: |
+          MIN_PORTALS=1   # dưới mức này run sẽ đỏ (gửi email); chỉ còn 1 portal thì chỉ cảnh báo vàng
           real=$(grep -E '^https?://' Mac_playlist.m3u | grep -vcE '^https?://(localhost|127\.0\.0\.1)(:|/|$)' || true)
           total=$(grep -cE '^https?://' Mac_playlist.m3u || true)
+          portals=$(grep -oE 'Selected [0-9]+ portal' /tmp/stalker.log | grep -oE '[0-9]+' | tail -1 || true)
+          portals=${portals:-0}
           echo "Real stream links: $real / $total"
+          echo "Working portals: $portals (minimum $MIN_PORTALS)"
+          problems=""
           if [ "${real:-0}" -eq 0 ]; then
             echo "::warning::Portal returned no real stream links (only localhost placeholders). Keeping the previous Mac_playlist.m3u."
             git checkout -- Mac_playlist.m3u
+            problems="no real stream links, kept the previous playlist"
           fi
+          if [ "$portals" -lt "$MIN_PORTALS" ]; then
+            problems="${problems:+$problems; }no working portals (all MACs in Mac_list.txt failed)"
+          elif [ "$portals" -lt 2 ]; then
+            echo "::warning::Only $portals working portal. Add fresh MACs to Mac_list.txt before it expires."
+          fi
+          {
+            echo "### Playlist health"
+            echo "- Real stream links: $real / $total"
+            echo "- Working portals: $portals"
+            sed -n '/Selected [0-9]* portal/,/^$/p' /tmp/stalker.log | sed 's/^/    /'
+            [ -n "$problems" ] && echo "- **Problem:** $problems"
+          } >> "$GITHUB_STEP_SUMMARY"
+          # Saved for the final alert step, which fails the run so GitHub emails the owner.
+          [ -n "$problems" ] && echo "PLAYLIST_PROBLEMS=$problems" >> "$GITHUB_ENV"
+          exit 0
 
       - name: "① Commit Mac_playlist.m3u"
         run: |
@@ -125,3 +158,12 @@ jobs:
           git log --oneline -5
           echo "===== File output ====="
           ls -lh Mac_playlist.m3u live_schedule_Optimize.m3u Football_match_live.m3u 2>/dev/null || true
+
+      # ============================================================
+      # 5. CẢNH BÁO: làm cho run đỏ để GitHub gửi email
+      # ============================================================
+      - name: "🚨 Alert if playlist is degraded"
+        if: always() && env.PLAYLIST_PROBLEMS != ''
+        run: |
+          echo "::error::Playlist problem: $PLAYLIST_PROBLEMS"
+          exit 1
