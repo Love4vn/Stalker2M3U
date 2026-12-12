@@ -27,6 +27,12 @@ import requests
 # ========== CẤU HÌNH ==========
 DETAILED_DEBUG = False   # Bật True để xem response chi tiết (hữu ích khi gỡ lỗi expiry)
 MAX_PORTALS = 4          # Số lượng portal tối đa sẽ lấy (dựa trên số kênh nhiều nhất)
+STREAM_TEST_SAMPLES = 5  # Số kênh được thử khi kiểm tra một portal (thay vì chỉ kênh đầu tiên)
+
+
+def is_placeholder_url(url: str) -> bool:
+    """True nếu link là địa chỉ giả của portal (http://localhost/ch/...), không phát được trên thiết bị."""
+    return bool(re.match(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?(/|$)", (url or "").strip(), re.I))
 
 # ========== LỚP STALKER LITE ==========
 class StalkerLite:
@@ -405,28 +411,34 @@ def test_portal(url: str, mac: str, debug: bool = False, check_stream: bool = Tr
         
         # Kiểm tra stream thực tế nếu yêu cầu
         if check_stream and channels:
-            test_ch = channels[0]
-            stream_url = stalker.create_link(test_ch.get("cmd", ""))
-            if stream_url:
+            headers = {
+                'User-Agent': 'Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3',
+                'Cookie': f'mac={mac}; stb_lang=en; timezone=GMT',
+            }
+            if token:
+                headers['Authorization'] = f'Bearer {token}'
+            # Thử nhiều kênh rải đều trong danh sách; portal chỉ đạt khi có ít nhất
+            # một kênh trả về link thật (không phải localhost) và stream trả về nội dung hợp lệ.
+            step = max(1, len(channels) // STREAM_TEST_SAMPLES)
+            sample = channels[::step][:STREAM_TEST_SAMPLES]
+            stream_ok = False
+            for test_ch in sample:
+                stream_url = stalker.create_link(test_ch.get("cmd", ""))
+                if not stream_url or is_placeholder_url(stream_url):
+                    if debug:
+                        print(f"  No real stream URL for '{test_ch.get('name', '')}' (got: {stream_url or 'nothing'})")
+                    continue
                 if debug:
-                    print(f"  Testing stream URL (first channel): {stream_url[:100]}...")
-                headers = {
-                    'User-Agent': 'Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3',
-                    'Cookie': f'mac={mac}; stb_lang=en; timezone=GMT',
-                }
-                if token:
-                    headers['Authorization'] = f'Bearer {token}'
+                    print(f"  Testing stream URL: {stream_url[:100]}...")
                 if check_stream_url(stream_url, headers, debug):
-                    if debug:
-                        print("  Stream test: OK")
-                else:
-                    if debug:
-                        print("  Stream test: FAILED (error or inaccessible)")
-                    return None
-            else:
+                    stream_ok = True
+                    break
+            if not stream_ok:
                 if debug:
-                    print("  Could not create stream URL for test channel")
+                    print(f"  Stream test: FAILED on all {len(sample)} sampled channels (error, inaccessible or placeholder links)")
                 return None
+            if debug:
+                print("  Stream test: OK")
                 
     except Exception as e:
         print(f"Channel fetch failed for {url}: {e}")
@@ -538,6 +550,9 @@ def generate_playlist(portals: List[Dict], output_file: str):
             stream_url = stalker.create_link(ch.get("cmd", ""))
             if not stream_url:
                 print(f"    Failed to get stream URL for {ch.get('name')}")
+                continue
+            if is_placeholder_url(stream_url):
+                print(f"    Skipping {ch.get('name')}: portal returned a placeholder link ({stream_url})")
                 continue
 
             user_agent = "Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3"
