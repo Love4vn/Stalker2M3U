@@ -64,7 +64,10 @@ jobs:
       # (http://localhost/...) thì không ghi đè lên bản đang chạy được.
       - name: "① Guard: keep last good Mac_playlist.m3u"
         run: |
-          MIN_PORTALS=1   # dưới mức này run sẽ đỏ (gửi email); chỉ còn 1 portal thì chỉ cảnh báo vàng
+          MIN_PORTALS=1    # dưới mức này là "degraded"; chỉ còn 1 portal thì chỉ cảnh báo vàng
+          STREAK_LIMIT=3   # chỉ đỏ (gửi email) sau chừng này lần chạy liên tiếp bị lỗi (~3 giờ, vì chạy mỗi giờ)
+          STREAK_FILE=".github/playlist_degraded_streak.txt"
+
           real=$(grep -E '^https?://' Mac_playlist.m3u | grep -vcE '^https?://(localhost|127\.0\.0\.1)(:|/|$)' || true)
           total=$(grep -cE '^https?://' Mac_playlist.m3u || true)
           portals=$(grep -oE 'Selected [0-9]+ portal' /tmp/stalker.log | grep -oE '[0-9]+' | tail -1 || true)
@@ -82,22 +85,42 @@ jobs:
           elif [ "$portals" -lt 2 ]; then
             echo "::warning::Only $portals working portal. Add fresh MACs to Mac_list.txt before it expires."
           fi
+
+          # Chạy bị lỗi liên tiếp mấy lần rồi: chỉ đỏ/gửi email khi đạt ngưỡng, để một lần
+          # trục trặc thoáng qua của portal không làm phiền mỗi giờ.
+          prev_streak=$(cat "$STREAK_FILE" 2>/dev/null || echo 0)
+          case "$prev_streak" in (''|*[!0-9]*) prev_streak=0 ;; esac
+          if [ -n "$problems" ]; then
+            streak=$((prev_streak + 1))
+          else
+            streak=0
+          fi
+          mkdir -p "$(dirname "$STREAK_FILE")"
+          echo "$streak" > "$STREAK_FILE"
+          echo "Degraded-run streak: $streak (alerts after $STREAK_LIMIT)"
+
           {
             echo "### Playlist health"
             echo "- Real stream links: $real / $total"
             echo "- Working portals: $portals"
             sed -n '/Selected [0-9]* portal/,/^$/p' /tmp/stalker.log | sed 's/^/    /'
-            [ -n "$problems" ] && echo "- **Problem:** $problems"
+            [ -n "$problems" ] && echo "- **Problem:** $problems (degraded-run streak: $streak)"
           } >> "$GITHUB_STEP_SUMMARY"
-          # Saved for the final alert step, which fails the run so GitHub emails the owner.
-          [ -n "$problems" ] && echo "PLAYLIST_PROBLEMS=$problems" >> "$GITHUB_ENV"
+
+          # Saved for the final alert step, which fails the run so GitHub emails the owner —
+          # but only once the problem has lasted $STREAK_LIMIT runs in a row.
+          if [ -n "$problems" ] && [ "$streak" -ge "$STREAK_LIMIT" ]; then
+            echo "PLAYLIST_PROBLEMS=$problems (degraded for $streak consecutive runs)" >> "$GITHUB_ENV"
+          elif [ -n "$problems" ]; then
+            echo "::warning::Playlist degraded ($problems) — streak $streak/$STREAK_LIMIT, not alerting yet"
+          fi
           exit 0
 
       - name: "① Commit Mac_playlist.m3u"
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add Mac_playlist.m3u
+          git add Mac_playlist.m3u .github/playlist_degraded_streak.txt
           git diff --cached --quiet && echo "⏭️ Không có thay đổi" && exit 0
           git commit -m "① Update Mac_playlist.m3u [skip ci]"
           for i in 1 2 3; do
