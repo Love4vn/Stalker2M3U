@@ -1,21 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="830058" group-title="Live UEFA Europa League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png",10/12 11:45 PM | UEFA 11 Hoffenheim vs Sturm Graz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B365CB469331F3FDD6CD1674EDC0D6D2
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=830058&extension=ts&play_token=7te3pndw4r
-#EXTINF:-1 tvg-id="830058" group-title="Live UEFA Europa League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png",10/12 11:45 PM | UEFA 11 Hoffenheim vs Sturm Graz
+#EXTINF:-1 tvg-id="1313096" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",13/12 12:30 AM | Live Football 10: Chelsea vs Manchester City
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 3A55BAF7C97B74C53BD39154BFCB5BD9
-http://localhost/ch/830058_
-#EXTINF:-1 tvg-id="830058" group-title="Live UEFA Europa League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png",11/12 12:45 AM | UEFA 11 Hoffenheim vs Sturm Graz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer B365CB469331F3FDD6CD1674EDC0D6D2
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=830058&extension=ts&play_token=7te3pndw4r
-#EXTINF:-1 tvg-id="830058" group-title="Live UEFA Europa League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3b0d8387980501f.png",11/12 12:45 AM | UEFA 11 Hoffenheim vs Sturm Graz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B3:2E:5D; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 3A55BAF7C97B74C53BD39154BFCB5BD9
-http://localhost/ch/830058_
+#EXTVLCOPT:http-header=Authorization: Bearer 396E267C38355C367D815D650A59E3EE
+http://localhost/ch/1313096_
