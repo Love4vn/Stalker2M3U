@@ -1,11 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="1313084" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",13/12 12:30 AM | Live Football 01 Chelsea v London City
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",14/12 01:00 AM | Live Football 09 Manchester United vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 8499670E9A89F6A6C055E11AE11FB5F8
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313084&extension=ts&play_token=7AkWfsVhcV
-#EXTINF:-1 tvg-id="1313096" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",13/12 12:30 AM | Live Football 10: Chelsea vs Manchester City
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313094&extension=ts&play_token=Q09DShGbNl
+#EXTINF:-1 tvg-id="1313094" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_d29aec2399f236da.png",14/12 02:00 AM | Live Football 09 Manchester United vs Crystal Palace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 8499670E9A89F6A6C055E11AE11FB5F8
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313096&extension=ts&play_token=qIGaBGhRGB
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1313094&extension=ts&play_token=Q09DShGbNl
+#EXTINF:-1 tvg-id="1802339" group-title="⚽️🇨🇵|Live Ligue 1-Match" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_22768e98b4115bfd.png",14/12 02:45 AM | PSF01 Liverpool vs Como // Liverpool vs Como
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 8499670E9A89F6A6C055E11AE11FB5F8
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1802339&extension=ts&play_token=QwXBKHVW38
