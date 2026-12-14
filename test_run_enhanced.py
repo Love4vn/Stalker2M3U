@@ -15,3 +15,17 @@ class RunnerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             self.assertEqual(main(["approved.txt",root,"--sports"]),1)
             engine.assert_called_once()
+
+    def test_real_cli_with_mocked_transport(self):
+        from pathlib import Path
+        sample = "#EXTM3U\n#EXTINF:-1,Example\nhttps://example.invalid/channel\n"
+        with tempfile.TemporaryDirectory() as root:
+            manifest = Path(root) / "sources.txt"
+            manifest.write_text("m3u,https://example.invalid/list.m3u\n")
+            output = Path(root) / "output"
+            with patch("unified_engine.fetch_m3u", return_value=sample):
+                self.assertEqual(main([str(manifest), str(output)]), 0)
+            self.assertEqual((output / "combined.m3u").read_text(), sample)
+            with patch("unified_engine.fetch_m3u", side_effect=RuntimeError):
+                self.assertEqual(main([str(manifest), str(output)]), 1)
+            self.assertEqual((output / "combined.m3u").read_text(), sample)
