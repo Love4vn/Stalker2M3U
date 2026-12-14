@@ -30,6 +30,6 @@ jobs:
           python -m pip install curl_cffi pycountry pyyaml
           python -m pip check
       - name: Offline Xtream tests
-        run: python -m unittest -v test_xtream_provider
+        run: python -m unittest -v test_xtream_provider test_source_parser
       - name: Summary
         run: echo 'Static baseline passed; no provider access or playlist publishing performed.' >> "$GITHUB_STEP_SUMMARY"
