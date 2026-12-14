@@ -29,3 +29,16 @@ class RunnerTests(unittest.TestCase):
             with patch("unified_engine.fetch_m3u", side_effect=RuntimeError):
                 self.assertEqual(main([str(manifest), str(output)]), 1)
             self.assertEqual((output / "combined.m3u").read_text(), sample)
+
+    @patch("run_enhanced.refresh", return_value=(2,1))
+    @patch("run_enhanced.engine", return_value=0)
+    def test_maintenance_continues_on_refresh_failure(self, engine, refresh):
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            directories = root / "directories.txt"
+            directories.write_text("https://example.invalid/\n")
+            self.assertEqual(main(["approved.txt",folder,"--directories",str(directories),"--health","--sports"]),1)
+            refresh.assert_called_once_with(["https://example.invalid/"],root/"inventory.json")
+            self.assertEqual(engine.call_args_list[0].args[0],["build","approved.txt",str(root/"combined.m3u"),"--health",str(root/"health.json")])
+            self.assertEqual(len(engine.call_args_list),3)
