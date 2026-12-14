@@ -7,6 +7,7 @@ from source_sync import sync_manifest
 from source_parser import parse_sources
 from unified_engine import build_playlist, write_private
 from sports_adapter import run_sports
+from source_health import record_health
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
@@ -20,6 +21,7 @@ def main(argv=None):
     build = commands.add_parser("build", help="Build private playlist from approved sources")
     build.add_argument("manifest")
     build.add_argument("output")
+    build.add_argument("--health")
     sports = commands.add_parser("sports", help="Run existing sports matching")
     sports.add_argument("kind", choices=["football", "schedule"])
     sports.add_argument("playlist")
@@ -34,7 +36,10 @@ def main(argv=None):
     elif args.command == "sports":
         run_sports(args.kind, args.playlist, args.output)
     else:
-        playlist, report = build_playlist(parse_sources(Path(args.manifest).read_text(encoding="utf-8")))
+        sources = parse_sources(Path(args.manifest).read_text(encoding="utf-8"))
+        playlist, report = build_playlist(sources)
+        if args.health:
+            record_health(args.health, sources, report)
         for index, kind, status in report:
             print(f"Source {index} ({kind}): {status}")
         if playlist is None:
