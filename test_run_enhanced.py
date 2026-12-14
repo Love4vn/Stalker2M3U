@@ -42,3 +42,21 @@ class RunnerTests(unittest.TestCase):
             refresh.assert_called_once_with(["https://example.invalid/"],root/"inventory.json")
             self.assertEqual(engine.call_args_list[0].args[0],["build","approved.txt",str(root/"combined.m3u"),"--health",str(root/"health.json")])
             self.assertEqual(len(engine.call_args_list),3)
+
+    @patch("run_enhanced.engine", side_effect=[0, RuntimeError(), 0])
+    def test_sports_failure_isolated(self, engine):
+        with tempfile.TemporaryDirectory() as root:
+            self.assertEqual(main(["approved.txt",root,"--sports","--cache"]),1)
+            self.assertEqual(len(engine.call_args_list),3)
+            self.assertIn("--cache-dir",engine.call_args_list[0].args[0])
+
+    def test_health_failure_preserves_new_playlist(self):
+        from pathlib import Path
+        sample = "#EXTM3U\n#EXTINF:-1,Example\nhttps://example.invalid/channel\n"
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            manifest = root / "sources.txt"
+            manifest.write_text("m3u,https://example.invalid/list.m3u\n")
+            with patch("unified_engine.fetch_m3u", return_value=sample), patch("engine_cli.record_health", side_effect=RuntimeError):
+                self.assertEqual(main([str(manifest),folder,"--health"]),1)
+            self.assertEqual((root/"combined.m3u").read_text(),sample)
