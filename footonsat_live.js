@@ -587,9 +587,6 @@ async function main() {
   for (const game of allGames) {
     for (const chInfo of game.channels) {
       const targetName = chInfo.channel_name;
-      const matching = channels.filter(ch => 
-        isChannelMatch(targetName, ch.name, game.league)
-      );
       // 🔍 Log chi tiết quá trình match
 console.log(`\n🎯 Tìm kênh cho: "${targetName}" (${game.league})`);
 
