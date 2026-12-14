@@ -3,6 +3,9 @@ import argparse
 from pathlib import Path
 from engine_cli import main as engine
 from refresh_candidates import refresh
+from playback_health import check_playlist
+from unified_engine import write_private
+import json
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
@@ -12,6 +15,7 @@ def main(argv=None):
     parser.add_argument("--directories", help="Approved public directory list for review-only refresh")
     parser.add_argument("--health", action="store_true")
     parser.add_argument("--cache", action="store_true")
+    parser.add_argument("--playback-limit", type=int, choices=range(1,21))
     args = parser.parse_args(argv)
     root = Path(args.output_directory)
     root.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -34,6 +38,15 @@ def main(argv=None):
     status = engine(command)
     if status:
         return status
+    if args.playback_limit:
+        try:
+            results = check_playlist(playlist.read_text(), args.playback_limit)
+            write_private(root / "playback_health.json", json.dumps(results, indent=2)+"\n")
+            if not results or any(row["status"] != "decoded" for row in results):
+                refresh_failed = True
+        except Exception:
+            refresh_failed = True
+            print("Playback verification failed")
     if args.sports:
         for kind in ("football", "schedule"):
             try:
