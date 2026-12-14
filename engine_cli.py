@@ -1,0 +1,39 @@
+"""Command-line entry point for the enhanced engine."""
+import argparse
+import json
+from pathlib import Path
+from source_discovery import discover
+from source_sync import sync_manifest
+from source_parser import parse_sources
+from unified_engine import build_playlist, write_private
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    scan = commands.add_parser("discover", help="Collect review-only candidates")
+    scan.add_argument("directory")
+    scan.add_argument("report")
+    sync = commands.add_parser("sync", help="Activate an explicitly approved manifest")
+    sync.add_argument("candidate")
+    sync.add_argument("manifest")
+    build = commands.add_parser("build", help="Build private playlist from approved sources")
+    build.add_argument("manifest")
+    build.add_argument("output")
+    args = parser.parse_args(argv)
+    if args.command == "discover":
+        candidates = discover(args.directory)
+        write_private(args.report, json.dumps(candidates, indent=2) + "\n")
+        print(f"Candidates requiring review: {len(candidates)}")
+    elif args.command == "sync":
+        print(f"Approved sources: {sync_manifest(args.candidate, args.manifest)}")
+    else:
+        playlist, report = build_playlist(parse_sources(Path(args.manifest).read_text(encoding="utf-8")))
+        for index, kind, status in report:
+            print(f"Source {index} ({kind}): {status}")
+        if playlist is None:
+            return 1
+        write_private(args.output, playlist)
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())
