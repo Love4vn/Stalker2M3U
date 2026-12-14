@@ -22,6 +22,7 @@ def main(argv=None):
     build.add_argument("manifest")
     build.add_argument("output")
     build.add_argument("--health")
+    build.add_argument("--cache-dir")
     sports = commands.add_parser("sports", help="Run existing sports matching")
     sports.add_argument("kind", choices=["football", "schedule"])
     sports.add_argument("playlist")
@@ -37,7 +38,7 @@ def main(argv=None):
         run_sports(args.kind, args.playlist, args.output)
     else:
         sources = parse_sources(Path(args.manifest).read_text(encoding="utf-8"))
-        playlist, report = build_playlist(sources)
+        playlist, report = build_playlist(sources, cache_dir=args.cache_dir) if args.cache_dir else build_playlist(sources)
         if args.health:
             record_health(args.health, sources, report)
         for index, kind, status in report:
