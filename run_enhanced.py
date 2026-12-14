@@ -11,6 +11,7 @@ def main(argv=None):
     parser.add_argument("--sports", action="store_true")
     parser.add_argument("--directories", help="Approved public directory list for review-only refresh")
     parser.add_argument("--health", action="store_true")
+    parser.add_argument("--cache", action="store_true")
     args = parser.parse_args(argv)
     root = Path(args.output_directory)
     root.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -28,12 +29,20 @@ def main(argv=None):
     command = ["build", args.manifest, str(playlist)]
     if args.health:
         command.extend(["--health", str(root / "health.json")])
+    if args.cache:
+        command.extend(["--cache-dir", str(root / "private_cache")])
     status = engine(command)
     if status:
         return status
     if args.sports:
         for kind in ("football", "schedule"):
-            engine(["sports", kind, str(playlist), str(root / (kind + ".m3u"))])
+            try:
+                if engine(["sports", kind, str(playlist), str(root / (kind + ".m3u"))]):
+                    refresh_failed = True
+                    print(f"Sports stage failed: {kind}")
+            except Exception:
+                refresh_failed = True
+                print(f"Sports stage failed: {kind}")
     return int(refresh_failed)
 
 if __name__ == "__main__":
