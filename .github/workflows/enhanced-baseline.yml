@@ -30,7 +30,7 @@ jobs:
           python -m pip install curl_cffi pycountry pyyaml
           python -m pip check
       - name: Offline Xtream tests
-        run: python -m unittest -v test_xtream_provider test_source_parser test_m3u_provider test_legacy_sources test_source_sync test_source_discovery test_unified_engine test_stalker_adapter test_engine_cli test_sports_adapter test_run_enhanced test_xtream_https
+        run: python -m unittest -v test_xtream_provider test_source_parser test_m3u_provider test_legacy_sources test_source_sync test_source_discovery test_unified_engine test_stalker_adapter test_engine_cli test_sports_adapter test_run_enhanced test_xtream_https test_original_generator
       - name: Summary
         run: echo 'Static baseline passed; no provider access or playlist publishing performed.' >> "$GITHUB_STEP_SUMMARY"
       - name: Public HLS playback smoke test
