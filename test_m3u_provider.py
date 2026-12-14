@@ -26,3 +26,7 @@ class M3UTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             fetch_m3u("http://example.invalid/list", client)
         client.get.assert_not_called()
+
+    def test_preserve_playback_directives(self):
+        sample = SAMPLE.replace("https://", "#EXTVLCOPT:http-user-agent=Example\nhttps://")
+        self.assertEqual(parse_m3u(sample), sample)
