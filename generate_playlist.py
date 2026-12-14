@@ -61,7 +61,7 @@ class M3UGenerator:
         async with StalkerClient(url, mac_norm, timeout=settings.request_timeout) as client:
             try:
                 if not await client.handshake():
-                    logger.warning(f"Handshake failed: {url} ({mac})")
+                    logger.warning("Provider handshake failed")
                     return None
 
                 # Lấy token và cookies để dùng cho header khi không dùng proxy
@@ -171,7 +171,7 @@ class M3UGenerator:
                 }
 
             except Exception as e:
-                logger.error(f"Error processing {url}: {e}")
+                logger.error("Provider processing failed")
                 return None
 
     async def _build_stream_info(self, client: StalkerClient, cmd: str, portal_url: str,
