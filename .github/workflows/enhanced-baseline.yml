@@ -1,0 +1,33 @@
+name: Enhanced baseline
+on:
+  push:
+    branches: [enhanced]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    if: github.ref == 'refs/heads/enhanced'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python syntax checks
+        run: python -m compileall -q -x '/\\.git/' .
+      - name: JavaScript syntax check
+        run: node --check footonsat_live.js
+      - name: Dependency installation
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip install curl_cffi pycountry pyyaml
+          python -m pip check
+      - name: Summary
+        run: echo 'Static baseline passed; no provider access or playlist publishing performed.' >> "$GITHUB_STEP_SUMMARY"
