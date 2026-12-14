@@ -1,0 +1,11 @@
+[Unit]
+Description=Hourly enhanced IPTV maintenance
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=120
+Unit=enhanced.service
+
+[Install]
+WantedBy=timers.target
