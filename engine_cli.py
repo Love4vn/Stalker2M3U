@@ -6,6 +6,7 @@ from source_discovery import discover
 from source_sync import sync_manifest
 from source_parser import parse_sources
 from unified_engine import build_playlist, write_private
+from sports_adapter import run_sports
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
@@ -19,6 +20,10 @@ def main(argv=None):
     build = commands.add_parser("build", help="Build private playlist from approved sources")
     build.add_argument("manifest")
     build.add_argument("output")
+    sports = commands.add_parser("sports", help="Run existing sports matching")
+    sports.add_argument("kind", choices=["football", "schedule"])
+    sports.add_argument("playlist")
+    sports.add_argument("output")
     args = parser.parse_args(argv)
     if args.command == "discover":
         candidates = discover(args.directory)
@@ -26,6 +31,8 @@ def main(argv=None):
         print(f"Candidates requiring review: {len(candidates)}")
     elif args.command == "sync":
         print(f"Approved sources: {sync_manifest(args.candidate, args.manifest)}")
+    elif args.command == "sports":
+        run_sports(args.kind, args.playlist, args.output)
     else:
         playlist, report = build_playlist(parse_sources(Path(args.manifest).read_text(encoding="utf-8")))
         for index, kind, status in report:
