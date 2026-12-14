@@ -10,11 +10,15 @@ def parse_m3u(text):
         raise ValueError("Missing M3U header")
     output = ["#EXTM3U"]
     pending = None
+    options = []
     seen = set()
     for raw in lines[1:]:
         line = raw.strip()
         if line.startswith("#EXTINF:"):
             pending = line
+            options = []
+        elif pending and line.startswith(("#EXTVLCOPT:", "#KODIPROP:", "#EXTHTTP:")):
+            options.append(line)
         elif line and not line.startswith("#"):
             if pending:
                 try:
@@ -23,9 +27,10 @@ def parse_m3u(text):
                 except ValueError:
                     valid = False
                 if valid and line not in seen:
-                    output.extend((pending, line))
+                    output.extend([pending, *options, line])
                     seen.add(line)
             pending = None
+            options = []
     if not seen:
         raise ValueError("No supported channel entries")
     return "\n".join(output) + "\n"
