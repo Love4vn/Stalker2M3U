@@ -5,6 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 from run_enhanced import main
 from m3u_provider import fetch_m3u
+from playback_health import check_playlist
 
 # Apple's public BipBop HLS test example.
 STREAM = "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8"
@@ -29,7 +30,9 @@ def run():
         playlist = (root / "output" / "combined.m3u").read_text()
         url = next(line for line in playlist.splitlines() if line.startswith("https://"))
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", url, "-map", "0:v:0", "-frames:v", "30", "-f", "null", "-"], check=True, timeout=90)
-        print("Public HLS video decoded successfully (30 frames requested).")
+        if [row["status"] for row in check_playlist(playlist, 1)] != ["decoded"]:
+            raise RuntimeError("Playback health checker did not verify public test video")
+        print("Public HLS video and playback health checker verified.")
 
 if __name__ == "__main__":
     run()
