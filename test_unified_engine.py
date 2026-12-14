@@ -25,3 +25,22 @@ class EngineTests(unittest.TestCase):
         sources = parse_sources("stalker,https://example.invalid,STB")
         self.assertIsNone(build_playlist(sources)[0])
         self.assertEqual(build_playlist(sources, stalker_adapter=lambda source: PLAYLIST)[0], PLAYLIST)
+
+    def test_cached_provider_failure_and_recovery(self):
+        import tempfile
+        sources = parse_sources("m3u,https://example.invalid/a\nm3u,https://example.invalid/b")
+        second = PLAYLIST.replace("/news", "/second")
+        updated = PLAYLIST.replace("/news", "/updated")
+        with tempfile.TemporaryDirectory() as folder:
+            with patch("unified_engine.fetch_m3u", side_effect=[PLAYLIST, second]):
+                self.assertIsNotNone(build_playlist(sources, cache_dir=folder)[0])
+            with patch("unified_engine.fetch_m3u", side_effect=[updated, RuntimeError()]):
+                result, report = build_playlist(sources, cache_dir=folder)
+                self.assertIn("/updated", result)
+                self.assertIn("/second", result)
+                self.assertEqual(report[1][2], "cached")
+            with patch("unified_engine.fetch_m3u", return_value=updated):
+                self.assertTrue(all(row[2]=="success" for row in build_playlist(sources, cache_dir=folder)[1]))
+        with tempfile.TemporaryDirectory() as folder:
+            with patch("unified_engine.fetch_m3u", side_effect=[PLAYLIST, RuntimeError()]):
+                self.assertIsNone(build_playlist(sources, cache_dir=folder)[0])
