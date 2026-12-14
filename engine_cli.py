@@ -39,13 +39,19 @@ def main(argv=None):
     else:
         sources = parse_sources(Path(args.manifest).read_text(encoding="utf-8"))
         playlist, report = build_playlist(sources, cache_dir=args.cache_dir) if args.cache_dir else build_playlist(sources)
+        health_failed = False
         if args.health:
-            record_health(args.health, sources, report)
+            try:
+                record_health(args.health, sources, report)
+            except Exception:
+                health_failed = True
+                print("Health report update failed")
         for index, kind, status in report:
             print(f"Source {index} ({kind}): {status}")
         if playlist is None:
             return 1
         write_private(args.output, playlist)
+        return int(health_failed)
     return 0
 
 if __name__ == "__main__":
