@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import tempfile
 from source_parser import parse_sources
+from stalker_adapter import export_stalker
 from xtream_provider import export_playlist
 from m3u_provider import fetch_m3u, parse_m3u
 
@@ -18,8 +19,8 @@ def build_playlist(sources, env=None, stalker_adapter=None):
             elif source.kind == "xtream":
                 prefix = source.credential_ref
                 result = export_playlist(source.url, env.get(prefix + "_USERNAME", ""), env.get(prefix + "_PASSWORD", ""))
-            elif source.kind == "stalker" and stalker_adapter is not None:
-                result = stalker_adapter(source)
+            elif source.kind == "stalker":
+                result = stalker_adapter(source) if stalker_adapter is not None else export_stalker(source, env)
             else:
                 raise ValueError("Adapter unavailable")
             normalized = parse_m3u(result)
