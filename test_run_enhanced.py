@@ -60,3 +60,16 @@ class RunnerTests(unittest.TestCase):
             with patch("unified_engine.fetch_m3u", return_value=sample), patch("engine_cli.record_health", side_effect=RuntimeError):
                 self.assertEqual(main([str(manifest),folder,"--health"]),1)
             self.assertEqual((root/"combined.m3u").read_text(),sample)
+
+    def test_playback_report(self):
+        from pathlib import Path
+        import json
+        sample = "#EXTM3U\n#EXTINF:-1,Example\nhttps://example.invalid/channel\n"
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            manifest = root / "sources.txt"
+            manifest.write_text("m3u,https://example.invalid/list.m3u\n")
+            with patch("unified_engine.fetch_m3u", return_value=sample), patch("run_enhanced.check_playlist", return_value=[{"stream_id":"test","status":"unverified"}]):
+                self.assertEqual(main([str(manifest),folder,"--playback-limit","1"]),1)
+            self.assertEqual(json.loads((root/"playback_health.json").read_text())[0]["status"],"unverified")
+            self.assertEqual((root/"combined.m3u").read_text(),sample)
