@@ -1,0 +1,14 @@
+[Unit]
+Description=Enhanced IPTV approved-source maintenance
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/stalker-enhanced
+EnvironmentFile=%h/.config/stalker-enhanced/environment
+UMask=0077
+ExecStart=%h/stalker-enhanced/.venv/bin/python run_enhanced.py %h/.config/stalker-enhanced/sources.txt %h/.local/state/stalker-enhanced --directories %h/.config/stalker-enhanced/directories.txt --health --sports
+TimeoutStartSec=30min
+NoNewPrivileges=true
+PrivateTmp=true
