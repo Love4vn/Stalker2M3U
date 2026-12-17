@@ -1,44 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
-http://localhost/ch/858523_
-#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
-http://localhost/ch/988078_
-#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858523&extension=ts&play_token=5Uq33MyGuy
-#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=988078&extension=ts&play_token=67gxR8kO5a
-#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
-http://localhost/ch/902082_
-#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902082&extension=ts&play_token=hHjEG8MWy9
-#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
-http://localhost/ch/902081_
-#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",17/12 11:30 PM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902081&extension=ts&play_token=b3A0vzU2EF
 #EXTINF:-1 tvg-id="1174218" group-title="Live UEFA Conference League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",18/12 03:00 AM | Panathinaikos vs Brighton H.A. (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
@@ -309,3 +269,43 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312033&
 #EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
 #EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=1312049&extension=ts&play_token=ic9erMo21q
+#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
+http://localhost/ch/858523_
+#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
+http://localhost/ch/988078_
+#EXTINF:-1 tvg-id="858523" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4874fbceb44994a7.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=858523&extension=ts&play_token=5Uq33MyGuy
+#EXTINF:-1 tvg-id="988078" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_b6544e76096de2e6.png",18/12 04:00 AM |  (USA┃ TENNIS CHANNEL HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=988078&extension=ts&play_token=67gxR8kO5a
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",18/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
+http://localhost/ch/902082_
+#EXTINF:-1 tvg-id="902082" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",18/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET PACIFIC FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902082&extension=ts&play_token=hHjEG8MWy9
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",18/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1B:79:39:03:73; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 873EFCAD961859CE375DEC22615F834E
+http://localhost/ch/902081_
+#EXTINF:-1 tvg-id="902081" group-title="🎾|Live Tennis" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_545fe96a3ea2267e.png",18/12 03:30 AM | Grand Slam of Curling (CA FR┃ SPORTSNET ONTARIO FHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 49AB83DB647DFDCD2999B8082BAD1995
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:B5:9D:76&stream=902081&extension=ts&play_token=b3A0vzU2EF
