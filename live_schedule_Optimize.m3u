@@ -1,201 +1,1016 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="588077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?39337",26/12 06:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588077&extension=ts&play_token=4UMejbF66M
+#EXTINF:-1 tvg-id="588012" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?26350",26/12 06:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588012&extension=ts&play_token=kRltjdE83z
+#EXTINF:-1 tvg-id="621661" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83167",26/12 06:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621661&extension=ts&play_token=NxAodGcsSL
+#EXTINF:-1 tvg-id="621639" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?30566",26/12 06:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 HEVC 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621639&extension=ts&play_token=BkikLngyeU
 #EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174218_
 #EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174214_
 #EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1311894_
 #EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174231_
 #EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174226_
 #EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1311899_
 #EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174236_
 #EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 06:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS ULTIMATE 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174213_
+#EXTINF:-1 tvg-id="1069751" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?ver=99413",26/12 06:30 PM | Aston Villa vs Leeds United (UK: TNT SPORT ULTIMATE ᵁᴴᴰ ³⁸⁴⁰ᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1069751&extension=ts&play_token=5DO4jt05Me
+#EXTINF:-1 tvg-id="1527617" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83895",26/12 06:30 PM | Aston Villa vs Leeds United (NOW: TNT SPORT 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527617&extension=ts&play_token=bFySZ0smY2
+#EXTINF:-1 tvg-id="1527616" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83895",26/12 06:30 PM | Aston Villa vs Leeds United (NOW: TNT SPORT 1 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527616&extension=ts&play_token=QjI1g9CTxm
+#EXTINF:-1 tvg-id="1290377" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 06:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290377&extension=ts&play_token=JIa82fQ1Xr
+#EXTINF:-1 tvg-id="1290372" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 06:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴴᴰ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290372&extension=ts&play_token=SG2fBlqKla
+#EXTINF:-1 tvg-id="1290332" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 06:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290332&extension=ts&play_token=MvHsqrCFGw
+#EXTINF:-1 tvg-id="1290327" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 06:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290327&extension=ts&play_token=x5Vn2nRkmH
+#EXTINF:-1 tvg-id="1290322" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 06:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290322&extension=ts&play_token=fbXGiZu6vS
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",26/12 07:30 PM | Aston Villa vs Leeds United (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/382836_
 #EXTINF:-1 tvg-id="1174213" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS ULTIMATE 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174213_
+#EXTINF:-1 tvg-id="1069751" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?ver=99413",26/12 07:30 PM | Aston Villa vs Leeds United (UK: TNT SPORT ULTIMATE ᵁᴴᴰ ³⁸⁴⁰ᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1069751&extension=ts&play_token=5DO4jt05Me
+#EXTINF:-1 tvg-id="588077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?39337",26/12 07:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588077&extension=ts&play_token=4UMejbF66M
+#EXTINF:-1 tvg-id="588012" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?26350",26/12 07:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588012&extension=ts&play_token=kRltjdE83z
+#EXTINF:-1 tvg-id="621661" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83167",26/12 07:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621661&extension=ts&play_token=NxAodGcsSL
+#EXTINF:-1 tvg-id="621639" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?30566",26/12 07:30 PM | Aston Villa vs Leeds United (UK: TNT SPORTS 1 HEVC 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621639&extension=ts&play_token=BkikLngyeU
 #EXTINF:-1 tvg-id="1174218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 RAW 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174218_
 #EXTINF:-1 tvg-id="1174214" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174214_
 #EXTINF:-1 tvg-id="1311894" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC RAW)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1311894_
 #EXTINF:-1 tvg-id="1174231" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174231_
 #EXTINF:-1 tvg-id="1174226" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174226_
 #EXTINF:-1 tvg-id="1311899" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1311899_
 #EXTINF:-1 tvg-id="1174236" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a584e4281cdbc11e.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ TNT SPORTS 1 HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1174236_
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",26/12 07:30 PM | Aston Villa vs Leeds United (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314077_
+#EXTINF:-1 tvg-id="2161759" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605",26/12 07:30 PM | Aston Villa vs Leeds United (TV: USA NETWORK ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2161759&extension=ts&play_token=r7mFgb2MIn
+#EXTINF:-1 tvg-id="1860593" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394",26/12 07:30 PM | Aston Villa vs Leeds United (US: PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="386461" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",26/12 07:30 PM | Aston Villa vs Leeds United (PT: DAZN 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386461&extension=ts&play_token=etn8aHX5vS
+#EXTINF:-1 tvg-id="380132" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6418.jpg?39102",26/12 07:30 PM | Aston Villa vs Leeds United (DE: Sky Sport Premier League HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380132&extension=ts&play_token=NikaCVP2bR
+#EXTINF:-1 tvg-id="2153188" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/1974.png?3369",26/12 07:30 PM | Aston Villa vs Leeds United (GR: NOVA SPORTS PREMIER LEAGUE ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153188&extension=ts&play_token=XHMddEwXYz
+#EXTINF:-1 tvg-id="2153156" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/10117.png?22304",26/12 07:30 PM | Aston Villa vs Leeds United (GR: NOVA SPORTS PREMIER LEAGUE ᴿᴬᵂ ˢᵃᵗ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153156&extension=ts&play_token=aZrbaRBNPg
+#EXTINF:-1 tvg-id="389850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14107.png?90923",26/12 07:30 PM | Aston Villa vs Leeds United (NO: V SPORT PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389850&extension=ts&play_token=XIHvmO1TFm
+#EXTINF:-1 tvg-id="1712557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14108.png?5351",26/12 07:30 PM | Aston Villa vs Leeds United (NO V SPORT PREMIER LEAGUE ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712557&extension=ts&play_token=4JiUK3Aet7
+#EXTINF:-1 tvg-id="2259343" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12234.png?62963",26/12 07:30 PM | Aston Villa vs Leeds United (WOW: SKY SPORT TOP EVENT ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2259343&extension=ts&play_token=7rG7DacYXQ
+#EXTINF:-1 tvg-id="380130" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?10703",26/12 07:30 PM | Aston Villa vs Leeds United (DE: Sky Sport Top Event HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380130&extension=ts&play_token=2jSDRGJPli
+#EXTINF:-1 tvg-id="479828" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?ver=68923",26/12 07:30 PM | Aston Villa vs Leeds United (DE: SKY SPORT TOP EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=479828&extension=ts&play_token=gKnQc7bdsX
+#EXTINF:-1 tvg-id="1980861" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427",26/12 07:30 PM | Aston Villa vs Leeds United (BE: PLAY SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980861&extension=ts&play_token=OjLORIpp3v
+#EXTINF:-1 tvg-id="284686" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45195",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT UNO UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284686&extension=ts&play_token=q6M9xoBRzS
+#EXTINF:-1 tvg-id="284687" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?45195",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT UNO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284687&extension=ts&play_token=886aMwAqTq
+#EXTINF:-1 tvg-id="284841" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?92364",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT UNO HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284841&extension=ts&play_token=LWXp4nfjfF
+#EXTINF:-1 tvg-id="285256" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT UNO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285256&extension=ts&play_token=CqHJDzveJm
+#EXTINF:-1 tvg-id="285257" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT UNO HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285257&extension=ts&play_token=JS7EwdgJgY
+#EXTINF:-1 tvg-id="401287" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?36077",26/12 07:30 PM | Aston Villa vs Leeds United (TR VIP: BEIN SPORTS 3 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401287&extension=ts&play_token=diLwsksdJ3
+#EXTINF:-1 tvg-id="401290" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?10337",26/12 07:30 PM | Aston Villa vs Leeds United (TR VIP: BEIN SPORTS 3 HD+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401290&extension=ts&play_token=l9ZpqkggzK
+#EXTINF:-1 tvg-id="401295" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1368.png?15245",26/12 07:30 PM | Aston Villa vs Leeds United (TR VIP: BEIN SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401295&extension=ts&play_token=32kR2JkF47
+#EXTINF:-1 tvg-id="460828" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png",26/12 07:30 PM | Aston Villa vs Leeds United (CY: CYTAVISION SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460828&extension=ts&play_token=0yk5XvK0Cz
+#EXTINF:-1 tvg-id="2084647" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 07:30 PM | Aston Villa vs Leeds United (CY: CYTAVISION SPORT 3 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2084647&extension=ts&play_token=rtPlmHmb96
+#EXTINF:-1 tvg-id="842682" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 07:30 PM | Aston Villa vs Leeds United (CY: CYTAVISION SPORT 3 ᴿᴬᵂ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842682&extension=ts&play_token=JvMA9OiDtB
+#EXTINF:-1 tvg-id="284704" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT CALCIO UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284704&extension=ts&play_token=NifKnF6xxb
+#EXTINF:-1 tvg-id="284705" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284705&extension=ts&play_token=hiLx06Dj6Y
+#EXTINF:-1 tvg-id="284850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?63357",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT CALCIO HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284850&extension=ts&play_token=USpq5K8E03
+#EXTINF:-1 tvg-id="285232" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285232&extension=ts&play_token=NF2EnCdsEp
+#EXTINF:-1 tvg-id="285233" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 07:30 PM | Aston Villa vs Leeds United (IT: SKY SPORT CALCIO HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285233&extension=ts&play_token=LLFoITUwKA
+#EXTINF:-1 tvg-id="1527617" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83895",26/12 07:30 PM | Aston Villa vs Leeds United (NOW: TNT SPORT 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527617&extension=ts&play_token=bFySZ0smY2
+#EXTINF:-1 tvg-id="1527616" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83895",26/12 07:30 PM | Aston Villa vs Leeds United (NOW: TNT SPORT 1 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527616&extension=ts&play_token=QjI1g9CTxm
+#EXTINF:-1 tvg-id="1290377" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 07:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290377&extension=ts&play_token=JIa82fQ1Xr
+#EXTINF:-1 tvg-id="1290372" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 07:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴴᴰ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290372&extension=ts&play_token=SG2fBlqKla
+#EXTINF:-1 tvg-id="1290332" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 07:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290332&extension=ts&play_token=MvHsqrCFGw
+#EXTINF:-1 tvg-id="1290327" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 07:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290327&extension=ts&play_token=x5Vn2nRkmH
+#EXTINF:-1 tvg-id="1290322" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?51391",26/12 07:30 PM | Aston Villa vs Leeds United (VIP: TNT SPORT 1 ᴿᴬᵂ ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290322&extension=ts&play_token=fbXGiZu6vS
+#EXTINF:-1 tvg-id="620786" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 07:30 PM | Aston Villa vs Leeds United (HUB PREMIER 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620786&extension=ts&play_token=gjgt4KUvtz
+#EXTINF:-1 tvg-id="386460" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",26/12 10:00 PM | Fulham vs Brighton & Hove Albion (PT: DAZN 2 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386460&extension=ts&play_token=eTawE5FHIL
 #EXTINF:-1 tvg-id="1314079" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png",26/12 10:00 PM | Ipswich Town vs Brentford (UK┃ HUB PREMIER 3 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314079_
+#EXTINF:-1 tvg-id="325067" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398",26/12 10:00 PM | Ipswich Town vs Brentford (US: NBC SPORTS NETWORK)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",26/12 10:00 PM | Ipswich Town vs Brentford (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/858577_
+#EXTINF:-1 tvg-id="1860593" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394",26/12 10:00 PM | Ipswich Town vs Brentford (US: PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="386458" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",26/12 10:00 PM | Ipswich Town vs Brentford (PT: DAZN 4 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386458&extension=ts&play_token=CvwUmpfGFf
+#EXTINF:-1 tvg-id="389847" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14110.png?76550",26/12 10:00 PM | Ipswich Town vs Brentford (NO: V SPORT PREMIER LEAGUE 3 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389847&extension=ts&play_token=LjtEzYMYzr
+#EXTINF:-1 tvg-id="1712554" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14110.png?76550",26/12 10:00 PM | Ipswich Town vs Brentford (NO V SPORT PREMIER LEAGUE 3 ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712554&extension=ts&play_token=pAOHkMj1Px
+#EXTINF:-1 tvg-id="620784" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 10:00 PM | Ipswich Town vs Brentford (HUB PREMIER 3 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620784&extension=ts&play_token=3W1E3zTj2y
+#EXTINF:-1 tvg-id="8198" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7660.jpg?21599",26/12 10:00 PM | Ipswich Town vs Brentford (SE: V Sport Extra ᴴᴰ ◉ ⁵⁰ᶠᵖˢ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=8198&extension=ts&play_token=lKnn7i6ld7
+#EXTINF:-1 tvg-id="368478" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7660.jpg?21599",26/12 10:00 PM | Ipswich Town vs Brentford (SE: V Sport Extra ᴿᴬᵂ ⁵⁰ᶠᵖˢ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=368478&extension=ts&play_token=1mi5YPiuR8
+#EXTINF:-1 tvg-id="1712641" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7660.jpg?21599",26/12 10:00 PM | Ipswich Town vs Brentford (SE: V SPORT EXTRA ᴴᴰ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712641&extension=ts&play_token=sVNpIoZ2Ag
+#EXTINF:-1 tvg-id="2153184" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12060.png?96946",26/12 10:00 PM | Ipswich Town vs Brentford (GR: NOVA SPORTS 2 ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153184&extension=ts&play_token=mEuuNxaa5Y
+#EXTINF:-1 tvg-id="401293" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?35041",26/12 10:00 PM | Ipswich Town vs Brentford (TR VIP: BEIN SPORTS MAX 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401293&extension=ts&play_token=hoB183VbIu
+#EXTINF:-1 tvg-id="401298" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?8118",26/12 10:00 PM | Ipswich Town vs Brentford (TR VIP: BEIN SPORTS MAX 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401298&extension=ts&play_token=uM5v8XOPFp
+#EXTINF:-1 tvg-id="460825" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png",26/12 10:00 PM | Ipswich Town vs Brentford (CY: CYTAVISION SPORTS 6 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460825&extension=ts&play_token=y2gvdKUBID
+#EXTINF:-1 tvg-id="842679" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 10:00 PM | Ipswich Town vs Brentford (CY: CYTAVISION SPORT 6 ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842679&extension=ts&play_token=2qJ07GUktY
+#EXTINF:-1 tvg-id="1712489" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14056.png?8745",26/12 10:00 PM | Ipswich Town vs Brentford (DK: TV3 SPORT ᴴᴰ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712489&extension=ts&play_token=qjNdSY7OxU
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/382836_
 #EXTINF:-1 tvg-id="1314081" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b5a69e028b48650.png",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (UK┃ HUB PREMIER 5 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314081_
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314077_
+#EXTINF:-1 tvg-id="325067" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (US: NBC SPORTS NETWORK)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/858577_
+#EXTINF:-1 tvg-id="1860593" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (US: PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="386461" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (PT: DAZN 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386461&extension=ts&play_token=etn8aHX5vS
+#EXTINF:-1 tvg-id="401286" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/532.png?78788",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (TR VIP: BEIN SPORTS 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401286&extension=ts&play_token=DsozbTZ7PY
+#EXTINF:-1 tvg-id="401289" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/532.png?33244",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (TR VIP: BEIN SPORTS 2 HD+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401289&extension=ts&play_token=IdiDYtTToI
+#EXTINF:-1 tvg-id="401294" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/532.png?20300",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (TR VIP: BEIN SPORTS 2 HD+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401294&extension=ts&play_token=Kwk2N6bfbw
+#EXTINF:-1 tvg-id="1712635" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13006.jpg?7275",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (SE: V SPORT PREMIUM ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712635&extension=ts&play_token=lxDtEhOe6H
+#EXTINF:-1 tvg-id="1712634" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6535.jpg?73504",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (SE: V SPORT PREMIUM ᴿᴬᵂ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712634&extension=ts&play_token=7YK1CE5lNR
+#EXTINF:-1 tvg-id="668719" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (FI: V SPORT PREMIUM ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=668719&extension=ts&play_token=qOLlnCWLP5
+#EXTINF:-1 tvg-id="1712415" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (FI: V SPORT PREMIUM ᴴᴰ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712415&extension=ts&play_token=mh7uNL1glZ
+#EXTINF:-1 tvg-id="389850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14107.png?90923",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (NO: V SPORT PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389850&extension=ts&play_token=XIHvmO1TFm
+#EXTINF:-1 tvg-id="1712557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14108.png?5351",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (NO V SPORT PREMIER LEAGUE ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712557&extension=ts&play_token=4JiUK3Aet7
+#EXTINF:-1 tvg-id="380132" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6418.jpg?39102",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (DE: Sky Sport Premier League HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380132&extension=ts&play_token=NikaCVP2bR
+#EXTINF:-1 tvg-id="1980861" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (BE: PLAY SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980861&extension=ts&play_token=OjLORIpp3v
+#EXTINF:-1 tvg-id="1686962" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14536.png?74145",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (VIP: CANAL+ FOOT ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1686962&extension=ts&play_token=2BGeaHVllW
+#EXTINF:-1 tvg-id="394814" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10020.jpg?ver=11693",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (FR: CANAL+ FOOT 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=394814&extension=ts&play_token=JoBA8Lnjve
+#EXTINF:-1 tvg-id="620782" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (HUB PREMIER 5 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620782&extension=ts&play_token=jgb39mgh2F
+#EXTINF:-1 tvg-id="460828" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (CY: CYTAVISION SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460828&extension=ts&play_token=0yk5XvK0Cz
+#EXTINF:-1 tvg-id="2084647" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (CY: CYTAVISION SPORT 3 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2084647&extension=ts&play_token=rtPlmHmb96
+#EXTINF:-1 tvg-id="842682" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (CY: CYTAVISION SPORT 3 ᴿᴬᵂ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842682&extension=ts&play_token=JvMA9OiDtB
+#EXTINF:-1 tvg-id="284704" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (IT: SKY SPORT CALCIO UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284704&extension=ts&play_token=NifKnF6xxb
+#EXTINF:-1 tvg-id="284705" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284705&extension=ts&play_token=hiLx06Dj6Y
+#EXTINF:-1 tvg-id="284850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?63357",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (IT: SKY SPORT CALCIO HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284850&extension=ts&play_token=USpq5K8E03
+#EXTINF:-1 tvg-id="285232" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285232&extension=ts&play_token=NF2EnCdsEp
+#EXTINF:-1 tvg-id="285233" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (IT: SKY SPORT CALCIO HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285233&extension=ts&play_token=LLFoITUwKA
+#EXTINF:-1 tvg-id="2153187" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/1974.png?3369",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (GR: NOVA SPORTS PRIME ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153187&extension=ts&play_token=usIBbvJsFV
+#EXTINF:-1 tvg-id="620786" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 10:00 PM | Tottenham Hotspur vs Bournemouth (HUB PREMIER 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620786&extension=ts&play_token=gjgt4KUvtz
 #EXTINF:-1 tvg-id="1314088" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",26/12 10:00 PM | Fulham vs Brighton H.A. (UK┃ HUB PREMIER 2 4K UHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314088_
 #EXTINF:-1 tvg-id="1314078" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png",26/12 10:00 PM | Fulham vs Brighton H.A. (UK┃ HUB PREMIER 2 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314078_
+#EXTINF:-1 tvg-id="325067" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398",26/12 10:00 PM | Fulham vs Brighton H.A. (US: NBC SPORTS NETWORK)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",26/12 10:00 PM | Fulham vs Brighton H.A. (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/858577_
+#EXTINF:-1 tvg-id="1860593" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394",26/12 10:00 PM | Fulham vs Brighton H.A. (US: PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="401291" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/540.png?79100",26/12 10:00 PM | Fulham vs Brighton H.A. (TR VIP: BEIN SPORTS 4 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401291&extension=ts&play_token=qxv1Q2Hz4e
+#EXTINF:-1 tvg-id="401296" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/540.png?76050",26/12 10:00 PM | Fulham vs Brighton H.A. (TR VIP: BEIN SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401296&extension=ts&play_token=DsxdebrdP6
+#EXTINF:-1 tvg-id="460827" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png",26/12 10:00 PM | Fulham vs Brighton H.A. (CY: CYTAVISION SPORTS 4 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460827&extension=ts&play_token=1kTINkhFaX
+#EXTINF:-1 tvg-id="842681" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",26/12 10:00 PM | Fulham vs Brighton H.A. (CY: CYTAVISION SPORT 4 ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842681&extension=ts&play_token=qmbLxpf2n1
+#EXTINF:-1 tvg-id="386460" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",26/12 10:00 PM | Fulham vs Brighton H.A. (PT: DAZN 2 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386460&extension=ts&play_token=eTawE5FHIL
+#EXTINF:-1 tvg-id="620787" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 10:00 PM | Fulham vs Brighton H.A. (HUB PREMIER 2 ᵁᴴᴰ ³⁸⁴⁰ᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620787&extension=ts&play_token=Iq7yeTylGr
+#EXTINF:-1 tvg-id="620785" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",26/12 10:00 PM | Fulham vs Brighton H.A. (HUB PREMIER 2 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620785&extension=ts&play_token=khkmQQpuxQ
+#EXTINF:-1 tvg-id="1980862" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427",26/12 10:00 PM | Fulham vs Brighton H.A. (BE: PLAY SPORTS 2 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980862&extension=ts&play_token=FJYdDZ4TvD
+#EXTINF:-1 tvg-id="380133" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6423.jpg?84668",26/12 10:00 PM | Fulham vs Brighton H.A. (DE: Sky Sport Mix HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380133&extension=ts&play_token=AIjbNZmkPG
+#EXTINF:-1 tvg-id="1712643" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14021.jpg?87402",26/12 10:00 PM | Fulham vs Brighton H.A. (SE: V SPORT 1 ᴴᴰ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712643&extension=ts&play_token=1JtG3xWBP5
+#EXTINF:-1 tvg-id="389848" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14109.png?53527",26/12 10:00 PM | Fulham vs Brighton H.A. (NO: V SPORT PREMIER LEAGUE 2 ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389848&extension=ts&play_token=gapbAWTE93
+#EXTINF:-1 tvg-id="1712555" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14109.png?53527",26/12 10:00 PM | Fulham vs Brighton H.A. (NO V SPORT PREMIER LEAGUE 2 ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712555&extension=ts&play_token=tNp9SxfHQn
 #EXTINF:-1 tvg-id="382836" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png",27/12 12:30 AM | Hull City vs Liverpool (HK┃ NOW SPORTS EPL 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/382836_
 #EXTINF:-1 tvg-id="394553" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS MAIN EVENT FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/394553_
 #EXTINF:-1 tvg-id="1312176" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS MAIN EVENT HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312176_
 #EXTINF:-1 tvg-id="1312008" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6c5cf7e3feb24582.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS MAIN EVENTS 4K)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312008_
 #EXTINF:-1 tvg-id="1312033" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS MAIN EVENTS HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312033_
 #EXTINF:-1 tvg-id="1312049" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0c2724337581a4cb.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312049_
+#EXTINF:-1 tvg-id="588046" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?31368",27/12 12:30 AM | Hull City vs Liverpool (UK: SKY SPORTS MAIN EVENT ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588046&extension=ts&play_token=4nvrxEGRoG
 #EXTINF:-1 tvg-id="1312036" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS PREMIER LEAGUE HEVC FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312036_
 #EXTINF:-1 tvg-id="1312048" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS PREMIER LEAGUE HEVC HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312048_
 #EXTINF:-1 tvg-id="394557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS PREMIER LEAGUE FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/394557_
 #EXTINF:-1 tvg-id="1312177" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS PREMIER LEAGUE HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312177_
+#EXTINF:-1 tvg-id="588026" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?ver=59721",27/12 12:30 AM | Hull City vs Liverpool (UK: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=588026&extension=ts&play_token=RDgFF01kCz
+#EXTINF:-1 tvg-id="621655" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?49491",27/12 12:30 AM | Hull City vs Liverpool (UK: SKY SPORTS PREMIER LEAGUE HEVC HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621655&extension=ts&play_token=zbiQ0zwOBc
+#EXTINF:-1 tvg-id="621633" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?93655",27/12 12:30 AM | Hull City vs Liverpool (UK: SKY SPORTS PREMIER LEAGUE HEVC 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=621633&extension=ts&play_token=8V8sD7uhqL
 #EXTINF:-1 tvg-id="1312002" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a08241e5309d79ac.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ SKY SPORTS PREMIER LEAUGE 50FPS)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1312002_
 #EXTINF:-1 tvg-id="1314077" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png",27/12 12:30 AM | Hull City vs Liverpool (UK┃ HUB PREMIER 1 FHD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/1314077_
+#EXTINF:-1 tvg-id="670268" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?29194",27/12 12:30 AM | Hull City vs Liverpool (NZ: SKY SPORTS PREMIER LEAGUE 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=670268&extension=ts&play_token=9oNV3GTJJS
+#EXTINF:-1 tvg-id="325067" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8202.png?21398",27/12 12:30 AM | Hull City vs Liverpool (US: NBC SPORTS NETWORK)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=325067&extension=ts&play_token=NWYfVPXitt
 #EXTINF:-1 tvg-id="858577" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_af2cc8b4e6c85846.png",27/12 12:30 AM | Hull City vs Liverpool (USA┃ NBC SPORTS NETWORK HD)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:B5:9D:76; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 4EA7C477691588DFE2DA8595F7CC8113
+#EXTVLCOPT:http-cookie=mac=00:1A:79:C8:7B:30; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer D1F32DB0C48EC72496D97D1E42EB2B92
 http://localhost/ch/858577_
+#EXTINF:-1 tvg-id="1860593" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13719.png?ver=77394",27/12 12:30 AM | Hull City vs Liverpool (US: PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1860593&extension=ts&play_token=gNomW7L8qV
+#EXTINF:-1 tvg-id="1527639" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793",27/12 12:30 AM | Hull City vs Liverpool (NOW: SKY SPORTS MAIN EVENT ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527639&extension=ts&play_token=3L0AYNRBIp
+#EXTINF:-1 tvg-id="1527638" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?92793",27/12 12:30 AM | Hull City vs Liverpool (NOW: SKY SPORTS MAIN EVENT ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527638&extension=ts&play_token=W1z0RqRcOF
+#EXTINF:-1 tvg-id="1527598" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?51065",27/12 12:30 AM | Hull City vs Liverpool (NOW: SKY SPORTS MAIN EVENT ᵁᴴᴰ ³⁸⁴⁰ᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527598&extension=ts&play_token=W0HEweDQsF
+#EXTINF:-1 tvg-id="1290315" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290315&extension=ts&play_token=BSHNiAK4oq
+#EXTINF:-1 tvg-id="1290294" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ᴴᴰ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290294&extension=ts&play_token=P4dDKx7Sv1
+#EXTINF:-1 tvg-id="1290241" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290241&extension=ts&play_token=v1xN2thdTT
+#EXTINF:-1 tvg-id="1290220" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290220&extension=ts&play_token=ak6aPJRhEZ
+#EXTINF:-1 tvg-id="1290207" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ᴿᴬᵂ ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290207&extension=ts&play_token=KWdr9PP0BD
+#EXTINF:-1 tvg-id="1290248" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12232.jpg?72698",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS MAIN EVENT ⁴ᵏ & ³⁸⁴⁰ᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290248&extension=ts&play_token=AdXNzLXpeN
+#EXTINF:-1 tvg-id="1527637" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614",27/12 12:30 AM | Hull City vs Liverpool (NOW: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527637&extension=ts&play_token=XISZwXSX5d
+#EXTINF:-1 tvg-id="1527636" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?89614",27/12 12:30 AM | Hull City vs Liverpool (NOW: SKY SPORTS PREMIER LEAGUE ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1527636&extension=ts&play_token=oeINESIkrN
+#EXTINF:-1 tvg-id="1290314" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?24",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS PREMIER LEAGUE ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290314&extension=ts&play_token=9umVMaDMVW
+#EXTINF:-1 tvg-id="1290293" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?24",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS PREMIER LEAGUE ᴴᴰ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290293&extension=ts&play_token=HO2U3X5i0u
+#EXTINF:-1 tvg-id="1290240" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?24",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290240&extension=ts&play_token=IOP6DjvEWl
+#EXTINF:-1 tvg-id="1290219" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?24",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ ʰᵉᵛᶜ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290219&extension=ts&play_token=hpCHZMIUIC
+#EXTINF:-1 tvg-id="1290206" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12261.png?24",27/12 12:30 AM | Hull City vs Liverpool (VIP: SKY SPORTS PREMIER LEAGUE ᴿᴬᵂ ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1290206&extension=ts&play_token=a2DHFztTgH
+#EXTINF:-1 tvg-id="2259342" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6418.jpg?39102",27/12 12:30 AM | Hull City vs Liverpool (WOW: SKY SPORT PREMIER LEAGUE ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2259342&extension=ts&play_token=6lwWl4pgb7
+#EXTINF:-1 tvg-id="380132" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6418.jpg?39102",27/12 12:30 AM | Hull City vs Liverpool (DE: Sky Sport Premier League HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380132&extension=ts&play_token=NikaCVP2bR
+#EXTINF:-1 tvg-id="386461" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12401.jpg?31701",27/12 12:30 AM | Hull City vs Liverpool (PT: DAZN 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=386461&extension=ts&play_token=etn8aHX5vS
+#EXTINF:-1 tvg-id="1712635" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13006.jpg?7275",27/12 12:30 AM | Hull City vs Liverpool (SE: V SPORT PREMIUM ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712635&extension=ts&play_token=lxDtEhOe6H
+#EXTINF:-1 tvg-id="1712634" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6535.jpg?73504",27/12 12:30 AM | Hull City vs Liverpool (SE: V SPORT PREMIUM ᴿᴬᵂ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712634&extension=ts&play_token=7YK1CE5lNR
+#EXTINF:-1 tvg-id="668719" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112",27/12 12:30 AM | Hull City vs Liverpool (FI: V SPORT PREMIUM ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=668719&extension=ts&play_token=qOLlnCWLP5
+#EXTINF:-1 tvg-id="1712415" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1434.jpg?30112",27/12 12:30 AM | Hull City vs Liverpool (FI: V SPORT PREMIUM ᴴᴰ ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712415&extension=ts&play_token=mh7uNL1glZ
+#EXTINF:-1 tvg-id="2153188" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/1974.png?3369",27/12 12:30 AM | Hull City vs Liverpool (GR: NOVA SPORTS PREMIER LEAGUE ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153188&extension=ts&play_token=XHMddEwXYz
+#EXTINF:-1 tvg-id="2153156" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/10117.png?22304",27/12 12:30 AM | Hull City vs Liverpool (GR: NOVA SPORTS PREMIER LEAGUE ᴿᴬᵂ ˢᵃᵗ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2153156&extension=ts&play_token=aZrbaRBNPg
+#EXTINF:-1 tvg-id="389850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14107.png?90923",27/12 12:30 AM | Hull City vs Liverpool (NO: V SPORT PREMIER LEAGUE ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=389850&extension=ts&play_token=XIHvmO1TFm
+#EXTINF:-1 tvg-id="1712557" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14108.png?5351",27/12 12:30 AM | Hull City vs Liverpool (NO V SPORT PREMIER LEAGUE ⱽᴵᴾ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1712557&extension=ts&play_token=4JiUK3Aet7
+#EXTINF:-1 tvg-id="2259343" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12234.png?62963",27/12 12:30 AM | Hull City vs Liverpool (WOW: SKY SPORT TOP EVENT ᴴᴰ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2259343&extension=ts&play_token=7rG7DacYXQ
+#EXTINF:-1 tvg-id="380130" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?10703",27/12 12:30 AM | Hull City vs Liverpool (DE: Sky Sport Top Event HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=380130&extension=ts&play_token=2jSDRGJPli
+#EXTINF:-1 tvg-id="479828" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?ver=68923",27/12 12:30 AM | Hull City vs Liverpool (DE: SKY SPORT TOP EVENT HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=479828&extension=ts&play_token=gKnQc7bdsX
+#EXTINF:-1 tvg-id="1980861" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/13177.jpg?61427",27/12 12:30 AM | Hull City vs Liverpool (BE: PLAY SPORTS 1 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=1980861&extension=ts&play_token=OjLORIpp3v
+#EXTINF:-1 tvg-id="401287" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?36077",27/12 12:30 AM | Hull City vs Liverpool (TR VIP: BEIN SPORTS 3 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401287&extension=ts&play_token=diLwsksdJ3
+#EXTINF:-1 tvg-id="401290" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?10337",27/12 12:30 AM | Hull City vs Liverpool (TR VIP: BEIN SPORTS 3 HD+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401290&extension=ts&play_token=l9ZpqkggzK
+#EXTINF:-1 tvg-id="401295" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1368.png?15245",27/12 12:30 AM | Hull City vs Liverpool (TR VIP: BEIN SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=401295&extension=ts&play_token=32kR2JkF47
+#EXTINF:-1 tvg-id="460828" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/logos/EUROPE/cytavision.png",27/12 12:30 AM | Hull City vs Liverpool (CY: CYTAVISION SPORTS 3 HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=460828&extension=ts&play_token=0yk5XvK0Cz
+#EXTINF:-1 tvg-id="2084647" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",27/12 12:30 AM | Hull City vs Liverpool (CY: CYTAVISION SPORT 3 ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=2084647&extension=ts&play_token=rtPlmHmb96
+#EXTINF:-1 tvg-id="842682" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10043.jpg?97125",27/12 12:30 AM | Hull City vs Liverpool (CY: CYTAVISION SPORT 3 ᴿᴬᵂ ◉)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=842682&extension=ts&play_token=JvMA9OiDtB
+#EXTINF:-1 tvg-id="284704" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",27/12 12:30 AM | Hull City vs Liverpool (IT: SKY SPORT CALCIO UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284704&extension=ts&play_token=NifKnF6xxb
+#EXTINF:-1 tvg-id="284705" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?94258",27/12 12:30 AM | Hull City vs Liverpool (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284705&extension=ts&play_token=hiLx06Dj6Y
+#EXTINF:-1 tvg-id="284850" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?63357",27/12 12:30 AM | Hull City vs Liverpool (IT: SKY SPORT CALCIO HEVC)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=284850&extension=ts&play_token=USpq5K8E03
+#EXTINF:-1 tvg-id="285232" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",27/12 12:30 AM | Hull City vs Liverpool (IT: SKY SPORT CALCIO 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285232&extension=ts&play_token=NF2EnCdsEp
+#EXTINF:-1 tvg-id="285233" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6437.jpg?22366",27/12 12:30 AM | Hull City vs Liverpool (IT: SKY SPORT CALCIO HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=285233&extension=ts&play_token=LLFoITUwKA
+#EXTINF:-1 tvg-id="641220" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897",27/12 12:30 AM | Hull City vs Liverpool (NO: V SPORT ULTRA UHD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641220&extension=ts&play_token=jqiQu42VwH
+#EXTINF:-1 tvg-id="641219" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897",27/12 12:30 AM | Hull City vs Liverpool (NO: V SPORT ULTRA ᴿᴬᵂ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641219&extension=ts&play_token=NdaOEysoKr
+#EXTINF:-1 tvg-id="641218" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12976.jpg?19897",27/12 12:30 AM | Hull City vs Liverpool (NO: V SPORT ULTRA ᴴᴰ)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=641218&extension=ts&play_token=4vz7IArUcl
+#EXTINF:-1 tvg-id="620786" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1886.jpg?ver=28983",27/12 12:30 AM | Hull City vs Liverpool (HUB PREMIER 1 4K)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:82:03:14; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer C68A80A3A2C8FDCBBA29F9CCCD9F646B
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:82:03:14&stream=620786&extension=ts&play_token=gjgt4KUvtz
