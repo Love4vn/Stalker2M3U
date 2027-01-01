@@ -1,86 +1,71 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2072538" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",31/12 03:15 AM | Live Villa vs. Liverpool all 8K ES: SOCCER 15
+#EXTINF:-1 tvg-id="2072536" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",02/01 03:00 AM | Leeds vs. Everton all | 8K ES: SOCCER 17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2072538&extension=ts&play_token=F7Hq698na3
-#EXTINF:-1 tvg-id="2145347" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",31/12 03:15 AM | Live Aston Villa Liverpool | 8K ES: DAZN 14
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2072536&extension=ts&play_token=WJ1fZ8iQkU
+#EXTINF:-1 tvg-id="2145349" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",02/01 03:00 AM | Leeds United Everton | 8K ES: DAZN 12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145347&extension=ts&play_token=ubTzKYBvme
-#EXTINF:-1 tvg-id="2046305" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",31/12 03:15 AM | LIVE ASTON VILLA LIVERPOOL 2026/27 JORNADA 18 (ES) 8K ES: MAX 6
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145349&extension=ts&play_token=lKXvqyyaDK
+#EXTINF:-1 tvg-id="2046306" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",02/01 03:00 AM | LEEDS UNITED EVERTON 2026/27 JORNADA 19 (ES) 8K ES: MAX 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046305&extension=ts&play_token=brMGxWcgYz
-#EXTINF:-1 tvg-id="2046599" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",31/12 03:15 AM | Live Aston Villa x Liverpool | 8K PT: DAZN 6
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046306&extension=ts&play_token=BNCeiUPQpE
+#EXTINF:-1 tvg-id="2046594" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",02/01 03:00 AM | Leeds x Everton | 8K PT: DAZN 11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046599&extension=ts&play_token=q1ADVS5h6m
-#EXTINF:-1 tvg-id="2072537" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",31/12 03:15 AM | Live Ipswich vs. Chelsea all 8K ES: SOCCER 16
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046594&extension=ts&play_token=Fs0z6Tpgu2
+#EXTINF:-1 tvg-id="1949743" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 07:00 PM | US (ESPN+ 169) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético Madrid) ( :00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2072537&extension=ts&play_token=A3rZJrlV7V
-#EXTINF:-1 tvg-id="2145345" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",31/12 03:15 AM | Live Ipswich Town Chelsea | 8K ES: DAZN 16
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949743&extension=ts&play_token=imgVg9bc1k
+#EXTINF:-1 tvg-id="1949742" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 07:00 PM | US (ESPN+ 170) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid (ESP)) ( :05)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145345&extension=ts&play_token=3QnRIf98R7
-#EXTINF:-1 tvg-id="2046306" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",31/12 03:15 AM | LIVE IPSWICH TOWN CHELSEA 2026/27 JORNADA 18 (ES) 8K ES: MAX 5
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949742&extension=ts&play_token=cEpIEfFMlP
+#EXTINF:-1 tvg-id="1949741" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 07:00 PM | US (ESPN+ 171) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid (ESP)) ( :10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046306&extension=ts&play_token=PKH4Rr4dFA
-#EXTINF:-1 tvg-id="2046589" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",31/12 03:15 AM | Live Ipswich Town x Chelsea | 8K PT: DAZN 16
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949741&extension=ts&play_token=kacgPO9d4H
+#EXTINF:-1 tvg-id="1949743" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 08:00 PM | US (ESPN+ 169) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético Madrid) ( :00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046589&extension=ts&play_token=KaNPP4aArg
-#EXTINF:-1 tvg-id="2066956" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",31/12 03:15 AM | Live Ipswich vs. Chelsea all 8K BR: SOCCER 1
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949743&extension=ts&play_token=imgVg9bc1k
+#EXTINF:-1 tvg-id="1949742" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 08:00 PM | US (ESPN+ 170) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid (ESP)) ( :05)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2066956&extension=ts&play_token=3p37sZfhDq
-#EXTINF:-1 tvg-id="2072538" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",31/12 03:15 AM | Live Villa vs. Liverpool all 8K ES: SOCCER 15
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949742&extension=ts&play_token=cEpIEfFMlP
+#EXTINF:-1 tvg-id="1949741" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",02/01 08:00 PM | US (ESPN+ 171) Soccer: Rayo vs. Atlético Madrid (Rayo vs. Atlético de Madrid (ESP)) ( :10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2072538&extension=ts&play_token=F7Hq698na3
-#EXTINF:-1 tvg-id="2145347" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",31/12 03:15 AM | Live Aston Villa Liverpool | 8K ES: DAZN 14
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949741&extension=ts&play_token=kacgPO9d4H
+#EXTINF:-1 tvg-id="1910189" group-title="⚽️🇨🇵|Live Ligue 1-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/fanatiz-premium.png",02/01 11:00 PM | (Fanatiz 001) Brest vs Olympique Marseille ( :00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145347&extension=ts&play_token=ubTzKYBvme
-#EXTINF:-1 tvg-id="2046305" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",31/12 03:15 AM | LIVE ASTON VILLA LIVERPOOL 2026/27 JORNADA 18 (ES) 8K ES: MAX 6
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1910189&extension=ts&play_token=0abzuD4uAO
+#EXTINF:-1 tvg-id="1949614" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",03/01 02:00 AM | US (ESPN+ 298) Soccer: Espanyol vs. Barcelona (Espanyol vs. Barcelona) ( :00)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046305&extension=ts&play_token=brMGxWcgYz
-#EXTINF:-1 tvg-id="2046599" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",31/12 03:15 AM | Live Aston Villa x Liverpool | 8K PT: DAZN 6
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949614&extension=ts&play_token=N0R9rMoKwy
+#EXTINF:-1 tvg-id="1949613" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",03/01 02:00 AM | US (ESPN+ 299) Soccer: Espanyol vs. Barcelona (Espanyol vs. Barcelona (ESP)) ( :05)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046599&extension=ts&play_token=q1ADVS5h6m
-#EXTINF:-1 tvg-id="2072538" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/PPVLIVE.png",31/12 04:30 AM | Live Villa vs. Liverpool all 8K ES: SOCCER 15
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949613&extension=ts&play_token=MaW8rPRpvE
+#EXTINF:-1 tvg-id="1949612" group-title="⚽️🇪🇦|Live La Liga-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/ESPN.png",03/01 02:00 AM | US (ESPN+ 300) Soccer: Espanyol vs. Barcelona (Espanyol vs. Barcelona (ESP)) ( :10)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
 #EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2072538&extension=ts&play_token=F7Hq698na3
-#EXTINF:-1 tvg-id="2145347" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182",31/12 04:30 AM | Live Aston Villa Liverpool | 8K ES: DAZN 14
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145347&extension=ts&play_token=ubTzKYBvme
-#EXTINF:-1 tvg-id="2046305" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/Max.png",31/12 04:30 AM | LIVE ASTON VILLA LIVERPOOL 2026/27 JORNADA 18 (ES) 8K ES: MAX 6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046305&extension=ts&play_token=brMGxWcgYz
-#EXTINF:-1 tvg-id="2046599" group-title="⚽️🏴󠁧󠁢󠁥󠁮󠁧󠁿|Live Premier League-Match" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN.png",31/12 04:30 AM | Live Aston Villa x Liverpool | 8K PT: DAZN 6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 836C0B25EF8F6219F0A39FB911171F8D
-http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2046599&extension=ts&play_token=q1ADVS5h6m
+#EXTVLCOPT:http-header=Authorization: Bearer A138F66EB7194E40574562971CBF0DA3
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1949612&extension=ts&play_token=n4X4Og7kME
